@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>SPK Prioritas Kemiskinan Jawa Barat — Modern Government Analytics (5 Kriteria BPS)</title>
+  <title>SPK Prioritas Kemiskinan Jawa Barat — Modern Government Analytics (4 Kriteria Kemiskinan BPS)</title>
   <!-- Official Tailwind CSS CDN (Standar Akademik & Industri) -->
   <script src="https://cdn.tailwindcss.com"></script>
   <!-- SheetJS Library untuk membaca berkas Excel (.XLSX) dan CSV resmi BPS / Open Data Jabar -->
@@ -92,7 +92,7 @@
           <svg class="w-4 h-4 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/>
           </svg>
-          Data Kabupaten / Kota (5 Param)
+          Data Kabupaten / Kota (4 Param)
         </button>
 
         <!-- 3. Import Dataset -->
@@ -110,7 +110,7 @@
           <svg class="w-4 h-4 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4"/>
           </svg>
-          Kriteria & Bobot (5 Parameter)
+          Kriteria & Bobot (4 Parameter)
         </button>
 
         <!-- 5. Perhitungan SAW -->
@@ -153,10 +153,10 @@
     <div class="p-4 border-t border-[#245B83]/40 bg-[#12233f]">
       <div class="flex items-center gap-2 mb-2">
         <span class="w-2 h-2 rounded-full bg-[#159B78] animate-pulse"></span>
-        <span class="text-[11px] font-semibold text-slate-200">Dataset BPS 2024 (5 Kriteria)</span>
+        <span class="text-[11px] font-semibold text-slate-200">Dataset BPS 2024 (4 Kriteria Kemiskinan)</span>
       </div>
       <div class="text-[10px] text-slate-400 leading-relaxed">
-        P₀, P₁, P₂, TPT, IPM &bull; Total Bobot: <span id="sidebar-weight-status" class="text-[#159B78] font-bold">100% (Valid)</span>
+        P₀, P₁, P₂, Jml Miskin &bull; Total Bobot: <span id="sidebar-weight-status" class="text-[#159B78] font-bold">100% (Valid)</span>
       </div>
     </div>
   </aside>
@@ -181,7 +181,7 @@
           <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
           </svg>
-          27 Wilayah &bull; 5 Kriteria BPS
+          27 Wilayah &bull; 4 Kriteria Kemiskinan BPS
         </span>
         <span id="topbar-weight-badge" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-medium bg-blue-50 text-[#245B83] border border-blue-200">
           <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -222,8 +222,8 @@
               </div>
             </div>
             <div class="mt-3">
-              <div class="text-3xl font-extrabold text-[#172B4D]">5 Kriteria</div>
-              <p class="text-xs text-[#245B83] font-medium mt-1">P₀, P₁, P₂, TPT (Benefit), IPM (Cost)</p>
+              <div class="text-3xl font-extrabold text-[#172B4D]">4 Kriteria</div>
+              <p class="text-xs text-[#245B83] font-medium mt-1">P₀, P₁, P₂, Jml Miskin (Benefit)</p>
             </div>
           </div>
 
@@ -235,8 +235,8 @@
               </div>
             </div>
             <div class="mt-3">
-              <div class="text-xl font-bold text-red-600 truncate" id="kpi-top-name">Kabupaten Kuningan</div>
-              <p class="text-xs text-[#64748B] font-medium mt-1" id="kpi-top-score">Skor Preferensi: 0.9421</p>
+              <div class="text-xl font-bold text-red-600 truncate" id="kpi-top-name">Kabupaten Indramayu</div>
+              <p class="text-xs text-[#64748B] font-medium mt-1" id="kpi-top-score">Skor Preferensi: -</p>
             </div>
           </div>
 
@@ -249,7 +249,7 @@
             </div>
             <div class="mt-3">
               <div class="text-3xl font-extrabold text-[#159B78]">Resmi BPS</div>
-              <p class="text-xs text-[#64748B] font-medium mt-1">Susenas &bull; Sakernas 2024</p>
+              <p class="text-xs text-[#64748B] font-medium mt-1">Susenas BPS Jabar 2024</p>
             </div>
           </div>
         </div>
@@ -260,7 +260,7 @@
             <div class="flex items-center justify-between mb-4">
               <div>
                 <h3 class="font-bold text-base text-[#1E293B]">Top 5 Daerah Prioritas Intervensi</h3>
-                <p class="text-xs text-[#64748B]">Wilayah dengan urgensi penanggulangan kemiskinan paling mendesak (5 Kriteria)</p>
+                <p class="text-xs text-[#64748B]">Wilayah dengan urgensi penanggulangan kemiskinan paling mendesak (4 Kriteria Kemiskinan)</p>
               </div>
               <button onclick="switchPage('results')" class="text-xs text-[#245B83] hover:text-[#159B78] font-semibold flex items-center gap-1 transition">
                 <span>Lihat Semua 27 &rarr;</span>
@@ -276,8 +276,7 @@
                     <th class="py-3 px-2 text-center">P₀ (%)</th>
                     <th class="py-3 px-2 text-center">P₁</th>
                     <th class="py-3 px-2 text-center">P₂</th>
-                    <th class="py-3 px-2 text-center">TPT (%)</th>
-                    <th class="py-3 px-2 text-center">IPM</th>
+                    <th class="py-3 px-2 text-center">Jml Miskin (rb)</th>
                     <th class="py-3 px-3 text-right font-bold text-[#172B4D]">Skor Vᵢ</th>
                     <th class="py-3 px-2 text-center">Status</th>
                   </tr>
@@ -355,9 +354,9 @@
         <div class="bg-white border border-slate-200/80 rounded-xl p-6 card-elevation space-y-4">
           <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
             <div>
-              <h3 class="font-bold text-base text-[#1E293B]">Master Data 5 Indikator Resmi BPS Jawa Barat 2024</h3>
+              <h3 class="font-bold text-base text-[#1E293B]">Master Data 4 Indikator Kemiskinan Resmi BPS Jawa Barat 2024</h3>
               <p class="text-xs text-[#64748B]">
-                27 Kabupaten/Kota dievaluasi berdasarkan Triad Kemiskinan FGT BPS (P₀, P₁, P₂), Ketenagakerjaan (TPT), dan Pembangunan Manusia (IPM).
+                27 Kabupaten/Kota dievaluasi khusus berdasarkan indikator kemiskinan Susenas BPS 2024: Triad Kemiskinan FGT (P₀, P₁, P₂) dan Jumlah Penduduk Miskin (ribu jiwa).
               </p>
             </div>
 
@@ -383,8 +382,7 @@
                     <th class="py-3 px-2 text-center">P₀ Miskin (%)</th>
                     <th class="py-3 px-2 text-center">P₁ Kedalaman</th>
                     <th class="py-3 px-2 text-center">P₂ Keparahan</th>
-                    <th class="py-3 px-2 text-center">TPT (%)</th>
-                    <th class="py-3 px-2 text-center">IPM</th>
+                    <th class="py-3 px-2 text-center">Jml Miskin (rb jiwa)</th>
                     <th class="py-3 px-2 text-center">Status Audit</th>
                   </tr>
                 </thead>
@@ -403,9 +401,9 @@
       <section id="page-import" class="space-y-6 hidden">
         <div class="bg-white border border-slate-200/80 rounded-xl p-6 card-elevation space-y-6">
           <div>
-            <h3 class="font-bold text-base text-[#1E293B]">Impor Dataset Indikator Baru (Mendukung 3 atau 5 Parameter)</h3>
+            <h3 class="font-bold text-base text-[#1E293B]">Impor Dataset Indikator Kemiskinan Baru (4 Parameter BPS)</h3>
             <p class="text-xs text-[#64748B]">
-              Unggah berkas data statistik BPS dalam format CSV atau Excel. Sistem secara cerdas memetakan nama kolom dan memfilter baris agregat 'Provinsi Jawa Barat'.
+              Unggah berkas data kemiskinan resmi BPS / Galura Data Jabar dalam format CSV atau Excel (.XLSX). Sistem otomatis memetakan nama kolom dan memfilter baris agregat 'Provinsi Jawa Barat'.
             </p>
           </div>
 
@@ -419,42 +417,34 @@
               Tarik dan lepaskan berkas <strong class="text-[#245B83]">CSV</strong> atau <strong class="text-[#159B78]">Excel (.XLSX)</strong> ke sini, atau <button onclick="document.getElementById('file-input').click()" class="text-[#245B83] hover:text-[#159B78] underline font-bold">pilih dari komputer</button>
             </div>
             <p class="text-[11px] text-[#64748B] mt-1">
-              Mendukung berkas resmi <strong>Open Data Jabar</strong> & <strong>BPS</strong> (Format Multi-Indikator 5 Kriteria maupun Berkas Mentah Single-Indikator P₀, P₁, P₂, TPT, IPM).
+              Mendukung berkas resmi <strong>Galura Data Jabar</strong> &amp; <strong>BPS</strong> (Format Gabungan 4 Kriteria maupun Berkas Mentah Single-Indikator P₀, P₁, P₂, Jumlah Penduduk Miskin).
             </p>
           </div>
 
-          <!-- Portal Resmi BPS & Open Data Jabar (Untuk Diuji Langsung oleh Dosen) -->
+          <!-- Portal Resmi BPS & Galura Data Jabar (Khusus Topik Kemiskinan) -->
           <div class="p-4 bg-emerald-50/70 border border-emerald-200 rounded-xl space-y-3">
             <div class="flex items-center gap-2">
               <span class="w-2.5 h-2.5 rounded-full bg-[#159B78]"></span>
-              <span class="font-bold text-xs text-emerald-900 uppercase tracking-wider">Tautan Portal Resmi Open Data Jabar & BPS (Bisa Diunduh Langsung di Depan Dosen):</span>
+              <span class="font-bold text-xs text-emerald-900 uppercase tracking-wider">Tautan Portal Resmi Galura Data Jabar &amp; BPS — Topik Kemiskinan:</span>
             </div>
             <p class="text-[11px] text-emerald-800 leading-relaxed">
-              Dosen atau penguji dapat langsung membuka portal resmi di bawah, mengklik tombol <strong>Unduh Data (Excel .XLSX / CSV)</strong>, lalu memasukkan berkas mentah tersebut ke kotak di atas tanpa perlu diedit. Sistem otomatis menyaring tahun terbaru (2024) dan memutakhirkan 27 Kabupaten/Kota:
+              Klik tautan resmi di bawah, pilih dataset yang berjudul <strong>"Berdasarkan Kabupaten/Kota di Jawa Barat"</strong> (bukan yang "Semester" / "Provinsi"), lalu unduh <strong>Excel (.XLSX) / CSV</strong> dan unggah ke kotak di atas tanpa perlu diedit. Sistem otomatis menyaring tahun <strong>2024</strong> dan memperbarui 27 Kabupaten/Kota:
             </p>
             <div class="grid grid-cols-1 md:grid-cols-2 gap-2 text-xs">
-              <a href="https://opendata.jabarprov.go.id/id/dataset/indeks-keparahan-kemiskinan-berdasarkan-kabupatenkota-di-jawa-barat" target="_blank" rel="noopener" class="flex items-center justify-between p-2.5 bg-white border border-emerald-300 rounded-lg hover:bg-emerald-100/50 transition group">
-                <span class="font-medium text-[#172B4D] group-hover:text-[#159B78]">1. Open Data Jabar: Indeks Keparahan (P₂)</span>
+              <a href="https://galura.jabarprov.go.id/dataset?wilayah=10001&organization=bps&topic=kemiskinan" target="_blank" rel="noopener" class="flex items-center justify-between p-2.5 bg-white border border-emerald-300 rounded-lg hover:bg-emerald-100/50 transition group">
+                <span class="font-medium text-[#172B4D] group-hover:text-[#159B78]">1. Galura Data Jabar: Persentase Miskin (P₀)</span>
                 <span class="text-[10px] text-[#159B78] font-bold">Buka Portal ↗</span>
               </a>
-              <a href="https://opendata.jabarprov.go.id/id/dataset/persentase-penduduk-miskin-berdasarkan-kabupatenkota-di-jawa-barat" target="_blank" rel="noopener" class="flex items-center justify-between p-2.5 bg-white border border-emerald-300 rounded-lg hover:bg-emerald-100/50 transition group">
-                <span class="font-medium text-[#172B4D] group-hover:text-[#159B78]">2. Open Data Jabar: Persentase Miskin (P₀)</span>
+              <a href="https://galura.jabarprov.go.id/dataset?wilayah=10001&organization=bps&topic=kemiskinan" target="_blank" rel="noopener" class="flex items-center justify-between p-2.5 bg-white border border-emerald-300 rounded-lg hover:bg-emerald-100/50 transition group">
+                <span class="font-medium text-[#172B4D] group-hover:text-[#159B78]">2. Galura Data Jabar: Indeks Kedalaman (P₁)</span>
                 <span class="text-[10px] text-[#159B78] font-bold">Buka Portal ↗</span>
               </a>
-              <a href="https://opendata.jabarprov.go.id/id/dataset/indeks-kedalaman-kemiskinan-berdasarkan-kabupatenkota-di-jawa-barat" target="_blank" rel="noopener" class="flex items-center justify-between p-2.5 bg-white border border-emerald-300 rounded-lg hover:bg-emerald-100/50 transition group">
-                <span class="font-medium text-[#172B4D] group-hover:text-[#159B78]">3. Open Data Jabar: Indeks Kedalaman (P₁)</span>
-                <span class="text-[10px] text-[#159B78] font-bold">Buka Portal ↗</span>
-              </a>
-              <a href="https://opendata.jabarprov.go.id/id/dataset/tingkat-pengangguran-terbuka-tpt-berdasarkan-kabupatenkota-di-jawa-barat" target="_blank" rel="noopener" class="flex items-center justify-between p-2.5 bg-white border border-emerald-300 rounded-lg hover:bg-emerald-100/50 transition group">
-                <span class="font-medium text-[#172B4D] group-hover:text-[#159B78]">4. Open Data Jabar: Pengangguran (TPT)</span>
-                <span class="text-[10px] text-[#159B78] font-bold">Buka Portal ↗</span>
-              </a>
-              <a href="https://opendata.jabarprov.go.id/id/dataset/indeks-pembangunan-manusia-ipm-berdasarkan-kabupatenkota-di-jawa-barat" target="_blank" rel="noopener" class="flex items-center justify-between p-2.5 bg-white border border-emerald-300 rounded-lg hover:bg-emerald-100/50 transition group">
-                <span class="font-medium text-[#172B4D] group-hover:text-[#159B78]">5. Open Data Jabar: IPM Metode Baru</span>
+              <a href="https://galura.jabarprov.go.id/dataset?wilayah=10001&organization=bps&topic=kemiskinan" target="_blank" rel="noopener" class="flex items-center justify-between p-2.5 bg-white border border-emerald-300 rounded-lg hover:bg-emerald-100/50 transition group">
+                <span class="font-medium text-[#172B4D] group-hover:text-[#159B78]">3. Galura Data Jabar: Indeks Keparahan (P₂)</span>
                 <span class="text-[10px] text-[#159B78] font-bold">Buka Portal ↗</span>
               </a>
               <a href="https://jabar.bps.go.id" target="_blank" rel="noopener" class="flex items-center justify-between p-2.5 bg-white border border-emerald-300 rounded-lg hover:bg-emerald-100/50 transition group">
-                <span class="font-medium text-[#172B4D] group-hover:text-[#159B78]">6. BPS Jawa Barat: Portal Tabel Dinamis</span>
+                <span class="font-medium text-[#172B4D] group-hover:text-[#159B78]">4. BPS Jawa Barat: Jumlah Penduduk Miskin</span>
                 <span class="text-[10px] text-[#159B78] font-bold">Buka Portal ↗</span>
               </a>
             </div>
@@ -464,14 +454,14 @@
           <div class="p-4 bg-slate-50 border border-slate-200/90 rounded-xl space-y-3">
             <div class="flex items-center justify-between">
               <div>
-                <span class="font-bold text-xs text-[#172B4D] uppercase tracking-wider">Paket Berkas CSV Siap Uji (Tinggal Unduh & Uji Coba Langsung):</span>
-                <p class="text-[11px] text-[#64748B] mt-0.5">Klik salah satu tombol di bawah untuk mengunduh berkas resmi BPS 2024 langsung ke laptop Anda, lalu seret ke kotak di atas.</p>
+                <span class="font-bold text-xs text-[#172B4D] uppercase tracking-wider">Paket Berkas CSV Siap Uji (Tinggal Unduh &amp; Uji Coba Langsung):</span>
+                <p class="text-[11px] text-[#64748B] mt-0.5">Klik salah satu tombol di bawah untuk mengunduh berkas 4 Kriteria Kemiskinan BPS 2024 langsung ke laptop Anda, lalu unggah ke kotak di atas.</p>
               </div>
             </div>
             <div class="flex flex-wrap items-center gap-2">
               <button onclick="downloadSampleValidCSV()" class="px-3.5 py-2 bg-[#245B83] hover:bg-[#1b4361] text-white rounded-lg text-xs font-semibold transition shadow-xs flex items-center gap-1.5">
                 <svg class="w-4 h-4 text-[#159B78]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
-                <span>1. Unduh Dataset Valid (27 Wilayah 5 Kriteria BPS 2024)</span>
+                <span>1. Unduh Dataset Valid (27 Wilayah 4 Kriteria Kemiskinan 2024)</span>
               </button>
               <button onclick="downloadSampleWithProvCSV()" class="px-3.5 py-2 bg-amber-600 hover:bg-amber-700 text-white rounded-lg text-xs font-semibold transition shadow-xs flex items-center gap-1.5">
                 <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
@@ -482,7 +472,7 @@
                 <span>3. Unduh Dataset Kasus Error (Uji Penolakan)</span>
               </button>
               <button onclick="downloadCSVTemplate()" class="px-3.5 py-2 bg-white border border-slate-300 hover:bg-slate-100 text-[#1E293B] rounded-lg text-xs font-semibold transition shadow-xs flex items-center gap-1.5">
-                <span>4. Unduh Template CSV 5 Kriteria Kosong</span>
+                <span>4. Unduh Template CSV 4 Kriteria Kosong</span>
               </button>
             </div>
           </div>
@@ -490,15 +480,15 @@
       </section>
 
       <!-- ======================================================== -->
-      <!-- PAGE 4: KRITERIA & BOBOT (5 KRITERIA) -->
+      <!-- PAGE 4: KRITERIA & BOBOT (4 KRITERIA KEMISKINAN) -->
       <!-- ======================================================== -->
       <section id="page-weights" class="space-y-6 hidden">
         <div class="bg-white border border-slate-200/80 rounded-xl p-6 card-elevation space-y-6">
           <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
             <div>
-              <h3 class="font-bold text-base text-[#1E293B]">Konfigurasi Bobot & Sifat 5 Kriteria (SAW)</h3>
+              <h3 class="font-bold text-base text-[#1E293B]">Konfigurasi Bobot &amp; Sifat 4 Kriteria Kemiskinan (SAW)</h3>
               <p class="text-xs text-[#64748B]">
-                Total bobot kelima kriteria ($w_1 + w_2 + w_3 + w_4 + w_5$) wajib sama dengan 1,00 (100%).
+                Total bobot keempat kriteria (w₁ + w₂ + w₃ + w₄) wajib sama dengan 1,00 (100%).
               </p>
             </div>
             <div id="weight-sum-indicator" class="px-3.5 py-1.5 rounded-lg text-xs font-bold bg-emerald-100 text-emerald-800 border border-emerald-300">
@@ -510,18 +500,18 @@
           <div class="flex flex-wrap items-center gap-2 pt-1 border-t border-slate-100">
             <span class="text-xs font-medium text-[#64748B]">Pilihan Preset Cepat:</span>
             <button onclick="applyPreset('balanced_analyst')" class="px-3 py-1.5 text-xs rounded-lg bg-emerald-50 text-[#159B78] border border-emerald-300 font-bold transition">
-              Rekomendasi Analis (25% - 20% - 20% - 15% - 20%)
+              Rekomendasi Analis (30% - 25% - 25% - 20%)
             </button>
-            <button onclick="applyPreset('poverty_focus')" class="px-3 py-1.5 text-xs rounded-lg bg-slate-100 hover:bg-slate-200 text-[#1E293B] font-medium transition">
-              Fokus Triad Kemiskinan BPS (30% - 25% - 25% - 10% - 10%)
+            <button onclick="applyPreset('fgt_focus')" class="px-3 py-1.5 text-xs rounded-lg bg-slate-100 hover:bg-slate-200 text-[#1E293B] font-medium transition">
+              Fokus Triad FGT (35% - 30% - 25% - 10%)
             </button>
             <button onclick="applyPreset('equal')" class="px-3 py-1.5 text-xs rounded-lg bg-slate-100 hover:bg-slate-200 text-[#1E293B] font-medium transition">
-              Bobot Rata (20% Tiap Kriteria)
+              Bobot Rata (25% Tiap Kriteria)
             </button>
           </div>
 
-          <!-- 5 Criteria Cards Grid -->
-          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+          <!-- 4 Criteria Cards Grid -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
             <!-- C1 -->
             <div class="border border-slate-200/90 rounded-xl p-4 bg-white shadow-xs space-y-3">
               <div class="flex items-center justify-between">
@@ -535,9 +525,9 @@
               <div class="space-y-1 pt-2 border-t border-slate-100">
                 <div class="flex justify-between text-xs">
                   <span class="text-[#64748B]">Bobot w₁:</span>
-                  <span class="font-bold text-[#159B78]" id="val-w1">0.25 (25%)</span>
+                  <span class="font-bold text-[#159B78]" id="val-w1">0.30 (30%)</span>
                 </div>
-                <input type="range" id="slider-w1" min="0" max="100" value="25" step="5" oninput="onWeightSliderChange()" class="w-full">
+                <input type="range" id="slider-w1" min="0" max="100" value="30" step="5" oninput="onWeightSliderChange()" class="w-full">
               </div>
             </div>
 
@@ -549,14 +539,14 @@
               </div>
               <div>
                 <h4 class="font-bold text-xs text-[#1E293B]">Indeks Kedalaman Kemiskinan (P₁)</h4>
-                <p class="text-[11px] text-[#64748B] mt-0.5">Kesenjangan rata-rata pengeluaran thd garis kemiskinan</p>
+                <p class="text-[11px] text-[#64748B] mt-0.5">Kesenjangan rata-rata pengeluaran terhadap garis kemiskinan</p>
               </div>
               <div class="space-y-1 pt-2 border-t border-slate-100">
                 <div class="flex justify-between text-xs">
                   <span class="text-[#64748B]">Bobot w₂:</span>
-                  <span class="font-bold text-[#159B78]" id="val-w2">0.20 (20%)</span>
+                  <span class="font-bold text-[#159B78]" id="val-w2">0.25 (25%)</span>
                 </div>
-                <input type="range" id="slider-w2" min="0" max="100" value="20" step="5" oninput="onWeightSliderChange()" class="w-full">
+                <input type="range" id="slider-w2" min="0" max="100" value="25" step="5" oninput="onWeightSliderChange()" class="w-full">
               </div>
             </div>
 
@@ -573,9 +563,9 @@
               <div class="space-y-1 pt-2 border-t border-slate-100">
                 <div class="flex justify-between text-xs">
                   <span class="text-[#64748B]">Bobot w₃:</span>
-                  <span class="font-bold text-[#159B78]" id="val-w3">0.20 (20%)</span>
+                  <span class="font-bold text-[#159B78]" id="val-w3">0.25 (25%)</span>
                 </div>
-                <input type="range" id="slider-w3" min="0" max="100" value="20" step="5" oninput="onWeightSliderChange()" class="w-full">
+                <input type="range" id="slider-w3" min="0" max="100" value="25" step="5" oninput="onWeightSliderChange()" class="w-full">
               </div>
             </div>
 
@@ -586,44 +576,25 @@
                 <span class="text-xs font-bold px-2 py-0.5 rounded bg-emerald-100 text-[#159B78]">Benefit (Max)</span>
               </div>
               <div>
-                <h4 class="font-bold text-xs text-[#1E293B]">Tingkat Pengangguran Terbuka (TPT)</h4>
-                <p class="text-[11px] text-[#64748B] mt-0.5">Persentase angkatan kerja menganggur (%)</p>
+                <h4 class="font-bold text-xs text-[#1E293B]">Jumlah Penduduk Miskin</h4>
+                <p class="text-[11px] text-[#64748B] mt-0.5">Skala absolut penduduk miskin (ribu jiwa — Susenas BPS 2024)</p>
               </div>
               <div class="space-y-1 pt-2 border-t border-slate-100">
                 <div class="flex justify-between text-xs">
                   <span class="text-[#64748B]">Bobot w₄:</span>
-                  <span class="font-bold text-[#159B78]" id="val-w4">0.15 (15%)</span>
+                  <span class="font-bold text-[#159B78]" id="val-w4">0.20 (20%)</span>
                 </div>
-                <input type="range" id="slider-w4" min="0" max="100" value="15" step="5" oninput="onWeightSliderChange()" class="w-full">
-              </div>
-            </div>
-
-            <!-- C5 -->
-            <div class="border border-slate-200/90 rounded-xl p-4 bg-white shadow-xs space-y-3 md:col-span-2 lg:col-span-1">
-              <div class="flex items-center justify-between">
-                <span class="font-mono font-bold text-xs px-2.5 py-1 rounded bg-[#245B83]/10 text-[#245B83]">Kriteria C5</span>
-                <span class="text-xs font-bold px-2 py-0.5 rounded bg-amber-100 text-amber-800">Cost (Min)</span>
-              </div>
-              <div>
-                <h4 class="font-bold text-xs text-[#1E293B]">Indeks Pembangunan Manusia (IPM)</h4>
-                <p class="text-[11px] text-[#64748B] mt-0.5">IPM rendah menandakan kebutuhan intervensi lebih tinggi</p>
-              </div>
-              <div class="space-y-1 pt-2 border-t border-slate-100">
-                <div class="flex justify-between text-xs">
-                  <span class="text-[#64748B]">Bobot w₅:</span>
-                  <span class="font-bold text-[#159B78]" id="val-w5">0.20 (20%)</span>
-                </div>
-                <input type="range" id="slider-w5" min="0" max="100" value="20" step="5" oninput="onWeightSliderChange()" class="w-full">
+                <input type="range" id="slider-w4" min="0" max="100" value="20" step="5" oninput="onWeightSliderChange()" class="w-full">
               </div>
             </div>
           </div>
 
           <div class="pt-4 border-t border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-3">
             <div class="text-xs text-[#64748B]">
-              <span class="font-bold text-[#172B4D]">Kriteria Benefit vs Cost:</span> C1 s.d. C4 dinormalisasi dengan $r = x / \max(x)$, sedangkan C5 (IPM) dinormalisasi dengan $r = \min(x) / x$.
+              <span class="font-bold text-[#172B4D]">Rumus Normalisasi SAW:</span> Keempat kriteria bersifat <strong>Benefit</strong> (semakin tinggi nilai kemiskinan, semakin tinggi prioritas), sehingga dinormalisasi dengan <code>rᵢⱼ = xᵢⱼ / max(xⱼ)</code>.
             </div>
             <button onclick="recalculateAndGoToResults()" class="px-5 py-2.5 bg-[#172B4D] hover:bg-[#245B83] text-white rounded-lg text-xs font-semibold transition shadow-xs flex items-center gap-2">
-              <span>Hitung & Lihat Hasil Perangkingan</span>
+              <span>Hitung &amp; Lihat Hasil Perangkingan</span>
               <span>&rarr;</span>
             </button>
           </div>
@@ -636,33 +607,29 @@
       <section id="page-calculation" class="space-y-6 hidden">
         <div class="bg-white border border-slate-200/80 rounded-xl p-6 card-elevation space-y-5">
           <div>
-            <h3 class="font-bold text-base text-[#1E293B]">Transparansi Rincian Perhitungan SAW (5 Parameter)</h3>
+            <h3 class="font-bold text-base text-[#1E293B]">Transparansi Rincian Perhitungan SAW (4 Parameter Kemiskinan)</h3>
             <p class="text-xs text-[#64748B]">
-              Tahapan matematis lengkap dari Matriks Asal ($X$), Nilai Ekstrem $\max/\min$, Matriks Normalisasi ($R$), hingga Nilai Preferensi ($V_i$).
+              Tahapan matematis lengkap dari Matriks Asal (X), Nilai Maksimum (max), Matriks Normalisasi (R), hingga Nilai Preferensi (Vᵢ).
             </p>
           </div>
 
           <!-- Reference Benchmark Values -->
-          <div class="grid grid-cols-2 sm:grid-cols-5 gap-3 p-4 bg-slate-50 border border-slate-200 rounded-lg text-xs">
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 p-4 bg-slate-50 border border-slate-200 rounded-lg text-xs">
             <div>
               <span class="text-[#64748B]">Max C1 (P₀):</span>
-              <div class="font-bold text-[#245B83]" id="calc-max-c1">11.93% (Indramayu)</div>
+              <div class="font-bold text-[#245B83]" id="calc-max-c1">-</div>
             </div>
             <div>
               <span class="text-[#64748B]">Max C2 (P₁):</span>
-              <div class="font-bold text-[#245B83]" id="calc-max-c2">2.18 (Kuningan)</div>
+              <div class="font-bold text-[#245B83]" id="calc-max-c2">-</div>
             </div>
             <div>
               <span class="text-[#64748B]">Max C3 (P₂):</span>
-              <div class="font-bold text-[#245B83]" id="calc-max-c3">0.54 (Indramayu)</div>
+              <div class="font-bold text-[#245B83]" id="calc-max-c3">-</div>
             </div>
             <div>
-              <span class="text-[#64748B]">Max C4 (TPT):</span>
-              <div class="font-bold text-[#245B83]" id="calc-max-c4">8.97% (Cimahi)</div>
-            </div>
-            <div>
-              <span class="text-[#64748B]">Min C5 (IPM - Cost):</span>
-              <div class="font-bold text-amber-700" id="calc-min-c5">68.89 (Cianjur)</div>
+              <span class="text-[#64748B]">Max C4 (Jml Miskin):</span>
+              <div class="font-bold text-[#245B83]" id="calc-max-c4">-</div>
             </div>
           </div>
 
@@ -676,8 +643,7 @@
                     <th class="py-3 px-2 text-center">rᵢ₁ (P₀)</th>
                     <th class="py-3 px-2 text-center">rᵢ₂ (P₁)</th>
                     <th class="py-3 px-2 text-center">rᵢ₃ (P₂)</th>
-                    <th class="py-3 px-2 text-center">rᵢ₄ (TPT)</th>
-                    <th class="py-3 px-2 text-center">rᵢ₅ (IPM)</th>
+                    <th class="py-3 px-2 text-center">rᵢ₄ (Jml Miskin)</th>
                     <th class="py-3 px-3 text-right font-bold text-[#245B83]">Skor Akhir Vᵢ</th>
                     <th class="py-3 px-2 text-center">Detail</th>
                   </tr>
@@ -738,8 +704,7 @@
                     <th class="py-3 px-2 text-center">P₀ (%)</th>
                     <th class="py-3 px-2 text-center">P₁</th>
                     <th class="py-3 px-2 text-center">P₂</th>
-                    <th class="py-3 px-2 text-center">TPT (%)</th>
-                    <th class="py-3 px-2 text-center">IPM</th>
+                    <th class="py-3 px-2 text-center">Jml Miskin (rb)</th>
                     <th class="py-3 px-3 text-center w-40">Distribusi Skor</th>
                     <th class="py-3 px-3 text-right font-bold text-[#172B4D]">Skor Vᵢ</th>
                     <th class="py-3 px-2 text-center">Status</th>
@@ -794,56 +759,47 @@
       <section id="page-source" class="space-y-6 hidden">
         <div class="bg-white border border-slate-200/80 rounded-xl p-6 card-elevation space-y-6">
           <div>
-            <h3 class="font-bold text-base text-[#1E293B]">Dokumentasi Sumber Data Resmi & Tautan BPS Jawa Barat</h3>
+            <h3 class="font-bold text-base text-[#1E293B]">Dokumentasi Sumber Data Resmi &amp; Tautan BPS Jawa Barat (Kemiskinan)</h3>
             <p class="text-xs text-[#64748B]">
-              Seluruh data indikator yang digunakan dalam SPK ini bersumber dari publikasi resmi Badan Pusat Statistik (BPS) Provinsi Jawa Barat dan Satu Data Jawa Barat Tahun 2024.
+              Seluruh 4 kriteria kemiskinan yang digunakan dalam SPK ini bersumber dari publikasi resmi Badan Pusat Statistik (BPS) Provinsi Jawa Barat (<strong>Susenas 2024</strong>) dan portal Satu Data <strong>Galura Data Jabar</strong> topik Kemiskinan.
             </p>
           </div>
 
           <div class="grid grid-cols-1 md:grid-cols-2 gap-5 text-xs">
             <div class="p-4 bg-slate-50 border border-slate-200 rounded-xl space-y-2">
-              <span class="font-bold text-[#172B4D] text-sm block">1. Persentase Penduduk Miskin (P₀)</span>
+              <span class="font-bold text-[#172B4D] text-sm block">1. Persentase Penduduk Miskin (P₀) — Benefit</span>
               <p class="text-[#64748B] leading-relaxed">
-                Proporsi penduduk yang memiliki rata-rata pengeluaran per kapita per bulan di bawah Garis Kemiskinan (*Headcount Index*).
+                Proporsi penduduk yang memiliki rata-rata pengeluaran per kapita per bulan di bawah Garis Kemiskinan (<em>Headcount Index</em>).
               </p>
-              <div class="text-[11px] text-[#245B83]"><strong>Lembaga & Survei:</strong> BPS Provinsi Jawa Barat — Susenas 2024</div>
-              <div class="text-[11px] text-[#159B78]"><strong>Tautan Resmi:</strong> <a href="https://jabar.bps.go.id" target="_blank" class="underline font-semibold">https://jabar.bps.go.id</a></div>
+              <div class="text-[11px] text-[#245B83]"><strong>Lembaga &amp; Survei:</strong> BPS Provinsi Jawa Barat — Susenas 2024</div>
+              <div class="text-[11px] text-[#159B78]"><strong>Tautan Resmi:</strong> <a href="https://galura.jabarprov.go.id/dataset?wilayah=10001&organization=bps&topic=kemiskinan" target="_blank" rel="noopener" class="underline font-semibold">Galura Data Jabar (Topik Kemiskinan BPS)</a></div>
             </div>
 
             <div class="p-4 bg-slate-50 border border-slate-200 rounded-xl space-y-2">
-              <span class="font-bold text-[#172B4D] text-sm block">2. Indeks Kedalaman Kemiskinan (P₁)</span>
+              <span class="font-bold text-[#172B4D] text-sm block">2. Indeks Kedalaman Kemiskinan (P₁) — Benefit</span>
               <p class="text-[#64748B] leading-relaxed">
-                Ukuran rata-rata kesenjangan pengeluaran masing-masing penduduk miskin terhadap garis kemiskinan (*Poverty Gap Index*). Makin tinggi nilai $P_1$, makin jauh pengeluaran penduduk miskin dari garis batas.
+                Ukuran rata-rata kesenjangan pengeluaran masing-masing penduduk miskin terhadap garis kemiskinan (<em>Poverty Gap Index</em>). Makin tinggi nilai P₁, makin jauh pengeluaran penduduk miskin dari garis batas.
               </p>
-              <div class="text-[11px] text-[#245B83]"><strong>Lembaga & Survei:</strong> BPS Provinsi Jawa Barat — Susenas 2024</div>
-              <div class="text-[11px] text-[#159B78]"><strong>Tautan Resmi:</strong> <a href="https://jabar.bps.go.id" target="_blank" class="underline font-semibold">https://jabar.bps.go.id</a></div>
+              <div class="text-[11px] text-[#245B83]"><strong>Lembaga &amp; Survei:</strong> BPS Provinsi Jawa Barat — Susenas 2024</div>
+              <div class="text-[11px] text-[#159B78]"><strong>Tautan Resmi:</strong> <a href="https://galura.jabarprov.go.id/dataset?wilayah=10001&organization=bps&topic=kemiskinan" target="_blank" rel="noopener" class="underline font-semibold">Galura Data Jabar (Topik Kemiskinan BPS)</a></div>
             </div>
 
             <div class="p-4 bg-slate-50 border border-slate-200 rounded-xl space-y-2">
-              <span class="font-bold text-[#172B4D] text-sm block">3. Indeks Keparahan Kemiskinan (P₂)</span>
+              <span class="font-bold text-[#172B4D] text-sm block">3. Indeks Keparahan Kemiskinan (P₂) — Benefit</span>
               <p class="text-[#64748B] leading-relaxed">
-                Memberikan gambaran mengenai penyebaran atau ketimpangan pengeluaran di antara sesama penduduk miskin (*Poverty Severity Index*).
+                Memberikan gambaran mengenai penyebaran atau ketimpangan pengeluaran di antara sesama penduduk miskin (<em>Poverty Severity Index</em>).
               </p>
-              <div class="text-[11px] text-[#245B83]"><strong>Lembaga:</strong> BPS Jabar & Satu Data Jabar</div>
-              <div class="text-[11px] text-[#159B78]"><strong>Tautan Resmi:</strong> <a href="https://opendata.jabarprov.go.id/id/dataset/indeks-keparahan-kemiskinan-berdasarkan-kabupatenkota-di-jawa-barat" target="_blank" class="underline font-semibold">Open Data Jabar Portal</a></div>
+              <div class="text-[11px] text-[#245B83]"><strong>Lembaga &amp; Survei:</strong> BPS Jabar &amp; Satu Data Jabar — Susenas 2024</div>
+              <div class="text-[11px] text-[#159B78]"><strong>Tautan Resmi:</strong> <a href="https://galura.jabarprov.go.id/dataset?wilayah=10001&organization=bps&topic=kemiskinan" target="_blank" rel="noopener" class="underline font-semibold">Galura Data Jabar (Topik Kemiskinan BPS)</a></div>
             </div>
 
             <div class="p-4 bg-slate-50 border border-slate-200 rounded-xl space-y-2">
-              <span class="font-bold text-[#172B4D] text-sm block">4. Tingkat Pengangguran Terbuka (TPT)</span>
+              <span class="font-bold text-[#172B4D] text-sm block">4. Jumlah Penduduk Miskin (ribu jiwa) — Benefit</span>
               <p class="text-[#64748B] leading-relaxed">
-                Persentase jumlah penganggur terhadap jumlah angkatan kerja. Menggambarkan tekanan pasar tenaga kerja dan kerentanan ekonomi lokal.
+                Jumlah absolut penduduk yang hidup di bawah garis kemiskinan (dalam satuan ribu jiwa). Menunjukkan besarnya skala sasaran intervensi bantuan sosial dan program pengentasan kemiskinan di suatu daerah.
               </p>
-              <div class="text-[11px] text-[#245B83]"><strong>Lembaga & Survei:</strong> BPS Jawa Barat — Sakernas 2024</div>
-              <div class="text-[11px] text-[#159B78]"><strong>Tautan Resmi:</strong> <a href="https://jabar.bps.go.id" target="_blank" class="underline font-semibold">https://jabar.bps.go.id</a></div>
-            </div>
-
-            <div class="p-4 bg-slate-50 border border-slate-200 rounded-xl space-y-2 md:col-span-2">
-              <span class="font-bold text-[#172B4D] text-sm block">5. Indeks Pembangunan Manusia (IPM - Sifat Cost)</span>
-              <p class="text-[#64748B] leading-relaxed">
-                Menilai kualitas capaian pembangunan manusia berbasis standar hidup layak, pendidikan, dan kesehatan. Dalam SPK ini bersifat **Cost**, di mana wilayah dengan IPM terendah memiliki urgensi penanganan kemiskinan lebih mendesak.
-              </p>
-              <div class="text-[11px] text-[#245B83]"><strong>Lembaga:</strong> BPS Provinsi Jawa Barat — Rilis IPM Metode Baru 2024</div>
-              <div class="text-[11px] text-[#159B78]"><strong>Tautan Resmi:</strong> <a href="https://jabar.bps.go.id" target="_blank" class="underline font-semibold">https://jabar.bps.go.id</a></div>
+              <div class="text-[11px] text-[#245B83]"><strong>Lembaga &amp; Survei:</strong> BPS Provinsi Jawa Barat — Susenas 2024 (Total Jabar: 3,85 juta jiwa)</div>
+              <div class="text-[11px] text-[#159B78]"><strong>Tautan Resmi:</strong> <a href="https://jabar.bps.go.id" target="_blank" rel="noopener" class="underline font-semibold">https://jabar.bps.go.id</a></div>
             </div>
           </div>
         </div>
@@ -870,60 +826,60 @@
     </div>
   </div>
 
-  <!-- JAVASCRIPT APPLICATION CORE (5 KRITERIA RESMI BPS 2024) -->
+  <!-- JAVASCRIPT APPLICATION CORE (4 KRITERIA MURNI KEMISKINAN BPS 2024) -->
   <script>
-    // Master Dataset 27 Wilayah Jawa Barat (Data Resmi BPS Jabar 2024 Lengkap)
+    // Master Dataset 27 Wilayah Jawa Barat (Data Resmi BPS Jabar — Susenas 2024, 100% Topik Kemiskinan)
+    // p0: Persentase Penduduk Miskin (%), p1: Indeks Kedalaman, p2: Indeks Keparahan, jm: Jumlah Penduduk Miskin (ribu jiwa)
     let currentData = [
-      { code: "3201", name: "Kabupaten Bogor", type: "Kabupaten", p0: 7.05, p1: 1.18, p2: 0.26, tpt: 7.34, ipm: 73.63 },
-      { code: "3202", name: "Kabupaten Sukabumi", type: "Kabupaten", p0: 6.87, p1: 1.05, p2: 0.20, tpt: 7.11, ipm: 70.18 },
-      { code: "3203", name: "Kabupaten Cianjur", type: "Kabupaten", p0: 10.14, p1: 1.76, p2: 0.41, tpt: 5.99, ipm: 68.89 },
-      { code: "3204", name: "Kabupaten Bandung", type: "Kabupaten", p0: 6.19, p1: 0.95, p2: 0.09, tpt: 6.36, ipm: 74.59 },
-      { code: "3205", name: "Kabupaten Garut", type: "Kabupaten", p0: 9.68, p1: 1.62, p2: 0.29, tpt: 6.96, ipm: 69.91 },
-      { code: "3206", name: "Kabupaten Tasikmalaya", type: "Kabupaten", p0: 10.23, p1: 1.54, p2: 0.15, tpt: 3.74, ipm: 69.98 },
-      { code: "3207", name: "Kabupaten Ciamis", type: "Kabupaten", p0: 7.39, p1: 1.28, p2: 0.20, tpt: 3.37, ipm: 73.64 },
-      { code: "3208", name: "Kabupaten Kuningan", type: "Kabupaten", p0: 11.88, p1: 2.18, p2: 0.53, tpt: 7.78, ipm: 71.56 },
-      { code: "3209", name: "Kabupaten Cirebon", type: "Kabupaten", p0: 11.00, p1: 1.82, p2: 0.36, tpt: 6.74, ipm: 72.30 },
-      { code: "3210", name: "Kabupaten Majalengka", type: "Kabupaten", p0: 10.82, p1: 1.89, p2: 0.45, tpt: 4.01, ipm: 71.37 },
-      { code: "3211", name: "Kabupaten Sumedang", type: "Kabupaten", p0: 9.10, p1: 1.52, p2: 0.45, tpt: 6.16, ipm: 74.57 },
-      { code: "3212", name: "Kabupaten Indramayu", type: "Kabupaten", p0: 11.93, p1: 2.05, p2: 0.54, tpt: 6.25, ipm: 70.72 },
-      { code: "3213", name: "Kabupaten Subang", type: "Kabupaten", p0: 9.49, p1: 1.68, p2: 0.46, tpt: 6.73, ipm: 72.05 },
-      { code: "3214", name: "Kabupaten Purwakarta", type: "Kabupaten", p0: 7.53, p1: 1.35, p2: 0.35, tpt: 7.34, ipm: 73.99 },
-      { code: "3215", name: "Kabupaten Karawang", type: "Kabupaten", p0: 7.42, p1: 1.31, p2: 0.28, tpt: 8.04, ipm: 73.82 },
-      { code: "3216", name: "Kabupaten Bekasi", type: "Kabupaten", p0: 4.51, p1: 0.88, p2: 0.17, tpt: 8.82, ipm: 76.80 },
-      { code: "3217", name: "Kabupaten Bandung Barat", type: "Kabupaten", p0: 10.11, p1: 1.48, p2: 0.23, tpt: 6.70, ipm: 70.77 },
-      { code: "3218", name: "Kabupaten Pangandaran", type: "Kabupaten", p0: 7.90, p1: 1.42, p2: 0.29, tpt: 1.58, ipm: 71.03 },
-      { code: "3271", name: "Kota Bogor", type: "Kota", p0: 5.51, p1: 1.08, p2: 0.24, tpt: 8.13, ipm: 79.03 },
-      { code: "3272", name: "Kota Sukabumi", type: "Kota", p0: 7.08, p1: 1.12, p2: 0.18, tpt: 8.34, ipm: 77.69 },
-      { code: "3273", name: "Kota Bandung", type: "Kota", p0: 3.36, p1: 0.62, p2: 0.14, tpt: 7.40, ipm: 83.75 },
-      { code: "3274", name: "Kota Cirebon", type: "Kota", p0: 9.02, p1: 1.48, p2: 0.25, tpt: 6.29, ipm: 78.09 },
-      { code: "3275", name: "Kota Bekasi", type: "Kota", p0: 3.80, p1: 0.65, p2: 0.21, tpt: 7.82, ipm: 83.55 },
-      { code: "3276", name: "Kota Depok", type: "Kota", p0: 2.34, p1: 0.38, p2: 0.07, tpt: 6.27, ipm: 83.05 },
-      { code: "3277", name: "Kota Cimahi", type: "Kota", p0: 4.16, p1: 0.85, p2: 0.21, tpt: 8.97, ipm: 80.30 },
-      { code: "3278", name: "Kota Tasikmalaya", type: "Kota", p0: 11.10, p1: 1.85, p2: 0.26, tpt: 6.49, ipm: 76.03 },
-      { code: "3279", name: "Kota Banjar", type: "Kota", p0: 5.82, p1: 1.15, p2: 0.29, tpt: 5.44, ipm: 75.01 }
+      { code: "3201", name: "Kabupaten Bogor", type: "Kabupaten", p0: 7.05, p1: 1.18, p2: 0.26, jm: 446.79 },
+      { code: "3202", name: "Kabupaten Sukabumi", type: "Kabupaten", p0: 6.87, p1: 1.05, p2: 0.20, jm: 175.93 },
+      { code: "3203", name: "Kabupaten Cianjur", type: "Kabupaten", p0: 10.14, p1: 1.76, p2: 0.41, jm: 239.30 },
+      { code: "3204", name: "Kabupaten Bandung", type: "Kabupaten", p0: 6.19, p1: 0.95, p2: 0.09, jm: 239.87 },
+      { code: "3205", name: "Kabupaten Garut", type: "Kabupaten", p0: 9.68, p1: 1.62, p2: 0.29, jm: 259.32 },
+      { code: "3206", name: "Kabupaten Tasikmalaya", type: "Kabupaten", p0: 10.23, p1: 1.54, p2: 0.15, jm: 186.75 },
+      { code: "3207", name: "Kabupaten Ciamis", type: "Kabupaten", p0: 7.39, p1: 1.28, p2: 0.20, jm: 90.80 },
+      { code: "3208", name: "Kabupaten Kuningan", type: "Kabupaten", p0: 11.88, p1: 2.18, p2: 0.53, jm: 131.80 },
+      { code: "3209", name: "Kabupaten Cirebon", type: "Kabupaten", p0: 11.00, p1: 1.82, p2: 0.36, jm: 245.90 },
+      { code: "3210", name: "Kabupaten Majalengka", type: "Kabupaten", p0: 10.82, p1: 1.89, p2: 0.45, jm: 134.60 },
+      { code: "3211", name: "Kabupaten Sumedang", type: "Kabupaten", p0: 9.10, p1: 1.52, p2: 0.45, jm: 108.89 },
+      { code: "3212", name: "Kabupaten Indramayu", type: "Kabupaten", p0: 11.93, p1: 2.05, p2: 0.54, jm: 212.10 },
+      { code: "3213", name: "Kabupaten Subang", type: "Kabupaten", p0: 9.49, p1: 1.68, p2: 0.46, jm: 152.60 },
+      { code: "3214", name: "Kabupaten Purwakarta", type: "Kabupaten", p0: 7.53, p1: 1.35, p2: 0.35, jm: 81.40 },
+      { code: "3215", name: "Kabupaten Karawang", type: "Kabupaten", p0: 7.42, p1: 1.31, p2: 0.28, jm: 187.80 },
+      { code: "3216", name: "Kabupaten Bekasi", type: "Kabupaten", p0: 4.51, p1: 0.88, p2: 0.17, jm: 204.50 },
+      { code: "3217", name: "Kabupaten Bandung Barat", type: "Kabupaten", p0: 10.11, p1: 1.48, p2: 0.23, jm: 179.70 },
+      { code: "3218", name: "Kabupaten Pangandaran", type: "Kabupaten", p0: 7.90, p1: 1.42, p2: 0.29, jm: 36.00 },
+      { code: "3271", name: "Kota Bogor", type: "Kota", p0: 5.51, p1: 1.08, p2: 0.24, jm: 73.93 },
+      { code: "3272", name: "Kota Sukabumi", type: "Kota", p0: 7.08, p1: 1.12, p2: 0.18, jm: 24.10 },
+      { code: "3273", name: "Kota Bandung", type: "Kota", p0: 3.36, p1: 0.62, p2: 0.14, jm: 101.10 },
+      { code: "3274", name: "Kota Cirebon", type: "Kota", p0: 9.02, p1: 1.48, p2: 0.25, jm: 29.17 },
+      { code: "3275", name: "Kota Bekasi", type: "Kota", p0: 3.80, p1: 0.65, p2: 0.21, jm: 128.84 },
+      { code: "3276", name: "Kota Depok", type: "Kota", p0: 2.34, p1: 0.38, p2: 0.07, jm: 62.60 },
+      { code: "3277", name: "Kota Cimahi", type: "Kota", p0: 4.16, p1: 0.85, p2: 0.21, jm: 27.00 },
+      { code: "3278", name: "Kota Tasikmalaya", type: "Kota", p0: 11.10, p1: 1.85, p2: 0.26, jm: 76.71 },
+      { code: "3279", name: "Kota Banjar", type: "Kota", p0: 5.82, p1: 1.15, p2: 0.29, jm: 11.20 }
     ];
 
-    // Bobot Default 5 Kriteria (Total = 1.00 / 100%)
+    // Bobot Default 4 Kriteria Kemiskinan (Total = 1.00 / 100%)
     let currentWeights = {
-      C1: 0.25, // P0 (Kemiskinan)
-      C2: 0.20, // P1 (Kedalaman)
-      C3: 0.20, // P2 (Keparahan)
-      C4: 0.15, // TPT
-      C5: 0.20  // IPM (Cost)
+      C1: 0.30, // P0 (Persentase Penduduk Miskin)
+      C2: 0.25, // P1 (Indeks Kedalaman)
+      C3: 0.25, // P2 (Indeks Keparahan)
+      C4: 0.20  // Jumlah Penduduk Miskin (ribu jiwa)
     };
 
     let calculatedResults = [];
     let historySessions = [
-      { id: 1, time: "2024-11-08 20:00", dataset: "BPS Jawa Barat 2024 (5 Kriteria Resmi)", weights: "C1:25%, C2:20%, C3:20%, C4:15%, C5:20%", count: 27, notes: "Master Data 5 Kriteria BPS Terverifikasi" }
+      { id: 1, time: "2024-11-08 20:00", dataset: "BPS Jawa Barat 2024 (4 Kriteria Kemiskinan)", weights: "C1:30%, C2:25%, C3:25%, C4:20%", count: 27, notes: "Master Data Susenas 2024 (Murni Kemiskinan)" }
     ];
 
     function switchPage(pageId) {
       const pages = ['dashboard', 'regions', 'import', 'weights', 'calculation', 'results', 'history', 'source'];
       const pageTitles = {
-        dashboard: "Dashboard Prioritas Kemiskinan (5 Kriteria BPS)",
-        regions: "Master Data 27 Kabupaten / Kota (5 Parameter)",
-        import: "Impor & Validasi Dataset BPS",
-        weights: "Pengaturan Bobot 5 Kriteria (SAW)",
+        dashboard: "Dashboard Prioritas Kemiskinan (4 Kriteria BPS)",
+        regions: "Master Data 27 Kabupaten / Kota (4 Parameter Kemiskinan)",
+        import: "Impor & Validasi Dataset Kemiskinan BPS",
+        weights: "Pengaturan Bobot 4 Kriteria Kemiskinan (SAW)",
         calculation: "Rincian Transparansi Matriks SAW",
         results: "Hasil Pemeringkatan & Rekomendasi Prioritas",
         history: "Riwayat Audit Sesi Perhitungan",
@@ -967,27 +923,24 @@
       sb.classList.toggle('-translate-x-full');
     }
 
-    // Weight Slider Change Handler (5 Sliders)
+    // Weight Slider Change Handler (4 Sliders)
     function onWeightSliderChange() {
       const w1 = parseInt(document.getElementById('slider-w1').value) / 100;
       const w2 = parseInt(document.getElementById('slider-w2').value) / 100;
       const w3 = parseInt(document.getElementById('slider-w3').value) / 100;
       const w4 = parseInt(document.getElementById('slider-w4').value) / 100;
-      const w5 = parseInt(document.getElementById('slider-w5').value) / 100;
 
       currentWeights.C1 = w1;
       currentWeights.C2 = w2;
       currentWeights.C3 = w3;
       currentWeights.C4 = w4;
-      currentWeights.C5 = w5;
 
       document.getElementById('val-w1').textContent = `${w1.toFixed(2)} (${(w1 * 100).toFixed(0)}%)`;
       document.getElementById('val-w2').textContent = `${w2.toFixed(2)} (${(w2 * 100).toFixed(0)}%)`;
       document.getElementById('val-w3').textContent = `${w3.toFixed(2)} (${(w3 * 100).toFixed(0)}%)`;
       document.getElementById('val-w4').textContent = `${w4.toFixed(2)} (${(w4 * 100).toFixed(0)}%)`;
-      document.getElementById('val-w5').textContent = `${w5.toFixed(2)} (${(w5 * 100).toFixed(0)}%)`;
 
-      const sum = (w1 + w2 + w3 + w4 + w5).toFixed(2);
+      const sum = (w1 + w2 + w3 + w4).toFixed(2);
       const indicator = document.getElementById('weight-sum-indicator');
       const topbarBadge = document.getElementById('topbar-weight-badge');
       const sidebarStatus = document.getElementById('sidebar-weight-status');
@@ -1003,7 +956,7 @@
         indicator.className = "px-3.5 py-1.5 rounded-lg text-xs font-bold bg-red-100 text-red-800 border border-red-300";
         indicator.textContent = `Total Bobot: ${sum} (Harus 1.00)`;
         topbarBadge.className = "inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-medium bg-red-50 text-red-700 border border-red-200";
-        topbarBadge.innerHTML = `⚠️ Total Bobot: ${sum} (Belum 100%)`;
+        topbarBadge.innerHTML = `Total Bobot: ${sum} (Belum 100%)`;
         sidebarStatus.className = "text-red-400 font-bold";
         sidebarStatus.textContent = `${sum} (Perlu 100%)`;
       }
@@ -1013,58 +966,57 @@
 
     function applyPreset(presetType) {
       if (presetType === 'balanced_analyst') {
-        currentWeights = { C1: 0.25, C2: 0.20, C3: 0.20, C4: 0.15, C5: 0.20 };
-        document.getElementById('slider-w1').value = 25;
-        document.getElementById('slider-w2').value = 20;
-        document.getElementById('slider-w3').value = 20;
-        document.getElementById('slider-w4').value = 15;
-        document.getElementById('slider-w5').value = 20;
-      } else if (presetType === 'poverty_focus') {
-        currentWeights = { C1: 0.30, C2: 0.25, C3: 0.25, C4: 0.10, C5: 0.10 };
+        currentWeights = { C1: 0.30, C2: 0.25, C3: 0.25, C4: 0.20 };
         document.getElementById('slider-w1').value = 30;
         document.getElementById('slider-w2').value = 25;
         document.getElementById('slider-w3').value = 25;
-        document.getElementById('slider-w4').value = 10;
-        document.getElementById('slider-w5').value = 10;
-      } else if (presetType === 'equal') {
-        currentWeights = { C1: 0.20, C2: 0.20, C3: 0.20, C4: 0.20, C5: 0.20 };
-        document.getElementById('slider-w1').value = 20;
-        document.getElementById('slider-w2').value = 20;
-        document.getElementById('slider-w3').value = 20;
         document.getElementById('slider-w4').value = 20;
-        document.getElementById('slider-w5').value = 20;
+      } else if (presetType === 'fgt_focus') {
+        currentWeights = { C1: 0.35, C2: 0.30, C3: 0.25, C4: 0.10 };
+        document.getElementById('slider-w1').value = 35;
+        document.getElementById('slider-w2').value = 30;
+        document.getElementById('slider-w3').value = 25;
+        document.getElementById('slider-w4').value = 10;
+      } else if (presetType === 'equal') {
+        currentWeights = { C1: 0.25, C2: 0.25, C3: 0.25, C4: 0.25 };
+        document.getElementById('slider-w1').value = 25;
+        document.getElementById('slider-w2').value = 25;
+        document.getElementById('slider-w3').value = 25;
+        document.getElementById('slider-w4').value = 25;
       }
       onWeightSliderChange();
     }
 
-    // Core SAW Calculator Engine for 5 Criteria
+    // Core SAW Calculator Engine for 4 Pure Poverty Criteria (all Benefit)
     function runSAW() {
-      const maxC1 = Math.max(...currentData.map(d => d.p0));
-      const maxC2 = Math.max(...currentData.map(d => d.p1));
-      const maxC3 = Math.max(...currentData.map(d => d.p2));
-      const maxC4 = Math.max(...currentData.map(d => d.tpt));
-      const minC5 = Math.min(...currentData.map(d => d.ipm));
+      const maxItemC1 = currentData.reduce((a, b) => (b.p0 > a.p0 ? b : a), currentData[0]);
+      const maxItemC2 = currentData.reduce((a, b) => (b.p1 > a.p1 ? b : a), currentData[0]);
+      const maxItemC3 = currentData.reduce((a, b) => (b.p2 > a.p2 ? b : a), currentData[0]);
+      const maxItemC4 = currentData.reduce((a, b) => (b.jm > a.jm ? b : a), currentData[0]);
 
-      document.getElementById('calc-max-c1').textContent = `${maxC1.toFixed(2)}% (Indramayu)`;
-      document.getElementById('calc-max-c2').textContent = `${maxC2.toFixed(2)} (Kuningan)`;
-      document.getElementById('calc-max-c3').textContent = `${maxC3.toFixed(2)} (Indramayu)`;
-      document.getElementById('calc-max-c4').textContent = `${maxC4.toFixed(2)}% (Cimahi)`;
-      document.getElementById('calc-min-c5').textContent = `${minC5.toFixed(2)} (Cianjur)`;
+      const maxC1 = maxItemC1.p0;
+      const maxC2 = maxItemC2.p1;
+      const maxC3 = maxItemC3.p2;
+      const maxC4 = maxItemC4.jm;
+
+      const shortName = n => n.replace(/^Kabupaten\s+/i, 'Kab. ');
+      document.getElementById('calc-max-c1').textContent = `${maxC1.toFixed(2)}% (${shortName(maxItemC1.name)})`;
+      document.getElementById('calc-max-c2').textContent = `${maxC2.toFixed(2)} (${shortName(maxItemC2.name)})`;
+      document.getElementById('calc-max-c3').textContent = `${maxC3.toFixed(2)} (${shortName(maxItemC3.name)})`;
+      document.getElementById('calc-max-c4').textContent = `${maxC4.toFixed(2)} rb (${shortName(maxItemC4.name)})`;
 
       calculatedResults = currentData.map(d => {
-        // Normalisasi
-        const r1 = d.p0 / maxC1;
-        const r2 = d.p1 / maxC2;
-        const r3 = d.p2 / maxC3;
-        const r4 = d.tpt / maxC4;
-        const r5 = minC5 / d.ipm; // Cost
+        // Normalisasi Benefit: r_ij = x_ij / max(x_j)
+        const r1 = maxC1 > 0 ? d.p0 / maxC1 : 0;
+        const r2 = maxC2 > 0 ? d.p1 / maxC2 : 0;
+        const r3 = maxC3 > 0 ? d.p2 / maxC3 : 0;
+        const r4 = maxC4 > 0 ? d.jm / maxC4 : 0;
 
-        // Pembobotan 5 Kriteria
+        // Pembobotan 4 Kriteria Kemiskinan
         const score = (currentWeights.C1 * r1) +
                       (currentWeights.C2 * r2) +
                       (currentWeights.C3 * r3) +
-                      (currentWeights.C4 * r4) +
-                      (currentWeights.C5 * r5);
+                      (currentWeights.C4 * r4);
 
         return {
           code: d.code,
@@ -1073,14 +1025,13 @@
           p0: d.p0,
           p1: d.p1,
           p2: d.p2,
-          tpt: d.tpt,
-          ipm: d.ipm,
-          r1, r2, r3, r4, r5,
+          jm: d.jm,
+          r1, r2, r3, r4,
           score
         };
       });
 
-      // Sorting Descending
+      // Sorting Descending (tie-breaker: P0 tertinggi)
       calculatedResults.sort((a, b) => {
         if (Math.abs(b.score - a.score) > 0.00001) return b.score - a.score;
         return b.p0 - a.p0;
@@ -1120,8 +1071,7 @@
           <td class="py-3 px-2 text-center font-mono">${item.p0.toFixed(2)}%</td>
           <td class="py-3 px-2 text-center font-mono">${item.p1.toFixed(2)}</td>
           <td class="py-3 px-2 text-center font-mono">${item.p2.toFixed(2)}</td>
-          <td class="py-3 px-2 text-center font-mono">${item.tpt.toFixed(2)}%</td>
-          <td class="py-3 px-2 text-center font-mono">${item.ipm.toFixed(2)}</td>
+          <td class="py-3 px-2 text-center font-mono">${item.jm.toFixed(2)}</td>
           <td class="py-3 px-3 text-right font-bold text-[#245B83] font-mono">${item.score.toFixed(4)}</td>
           <td class="py-3 px-2 text-center">
             <span class="px-2 py-0.5 rounded text-[10px] font-semibold bg-red-50 text-red-700 border border-red-200">
@@ -1147,8 +1097,7 @@
           <td class="py-3 px-2 text-center font-mono font-medium">${d.p0.toFixed(2)}%</td>
           <td class="py-3 px-2 text-center font-mono font-medium">${d.p1.toFixed(2)}</td>
           <td class="py-3 px-2 text-center font-mono font-medium">${d.p2.toFixed(2)}</td>
-          <td class="py-3 px-2 text-center font-mono font-medium">${d.tpt.toFixed(2)}%</td>
-          <td class="py-3 px-2 text-center font-mono font-medium">${d.ipm.toFixed(2)}</td>
+          <td class="py-3 px-2 text-center font-mono font-medium">${d.jm.toFixed(2)}</td>
           <td class="py-3 px-2 text-center">
             <span class="inline-flex items-center px-2 py-0.5 rounded text-[11px] font-semibold bg-emerald-50 text-[#159B78] border border-emerald-200">
               ✓ Valid BPS
@@ -1182,7 +1131,6 @@
           <td class="py-3 px-2 text-center font-mono text-[11px] font-bold text-[#159B78]">${item.r2.toFixed(4)}</td>
           <td class="py-3 px-2 text-center font-mono text-[11px] font-bold text-[#159B78]">${item.r3.toFixed(4)}</td>
           <td class="py-3 px-2 text-center font-mono text-[11px] font-bold text-[#159B78]">${item.r4.toFixed(4)}</td>
-          <td class="py-3 px-2 text-center font-mono text-[11px] font-bold text-amber-600">${item.r5.toFixed(4)}</td>
           <td class="py-3 px-3 text-right font-bold text-[#245B83] font-mono">${item.score.toFixed(4)}</td>
           <td class="py-3 px-2 text-center">
             <button onclick="openModalDetail('${item.name}')" class="text-[#245B83] hover:text-[#159B78] hover:underline text-[11px] font-semibold">
@@ -1221,8 +1169,7 @@
             <td class="py-3 px-2 text-center font-mono">${item.p0.toFixed(2)}%</td>
             <td class="py-3 px-2 text-center font-mono">${item.p1.toFixed(2)}</td>
             <td class="py-3 px-2 text-center font-mono">${item.p2.toFixed(2)}</td>
-            <td class="py-3 px-2 text-center font-mono">${item.tpt.toFixed(2)}%</td>
-            <td class="py-3 px-2 text-center font-mono">${item.ipm.toFixed(2)}</td>
+            <td class="py-3 px-2 text-center font-mono">${item.jm.toFixed(2)}</td>
             <td class="py-3 px-3">
               <div class="w-full bg-slate-100 rounded-full h-2 overflow-hidden">
                 <div class="bg-gradient-to-r from-[#245B83] to-[#159B78] h-2 rounded-full" style="width: ${barWidth}%"></div>
@@ -1266,7 +1213,7 @@
       switchPage('results');
     }
 
-    // Modal Details Popup (5 Criteria)
+    // Modal Details Popup (4 Pure Poverty Criteria)
     function openModalDetail(regionName) {
       const item = calculatedResults.find(d => d.name === regionName);
       if (!item) return;
@@ -1274,35 +1221,32 @@
       const maxC1 = Math.max(...currentData.map(d => d.p0));
       const maxC2 = Math.max(...currentData.map(d => d.p1));
       const maxC3 = Math.max(...currentData.map(d => d.p2));
-      const maxC4 = Math.max(...currentData.map(d => d.tpt));
-      const minC5 = Math.min(...currentData.map(d => d.ipm));
+      const maxC4 = Math.max(...currentData.map(d => d.jm));
 
       document.getElementById('modal-region-title').textContent = `Langkah Perhitungan SAW: ${item.name}`;
       document.getElementById('modal-region-content').innerHTML = `
         <div class="p-3 bg-slate-50 border border-slate-200 rounded-lg">
-          <div class="font-bold text-[#172B4D] mb-1">1. Nilai Indikator Mentah Asal (xᵢ):</div>
+          <div class="font-bold text-[#172B4D] mb-1">1. Nilai Indikator Kemiskinan Asal (xᵢ):</div>
           <ul class="list-disc list-inside text-[#64748B] space-y-0.5">
             <li>C1 (Persentase Miskin P₀): <strong>${item.p0.toFixed(2)}%</strong></li>
             <li>C2 (Kedalaman Kemiskinan P₁): <strong>${item.p1.toFixed(2)}</strong></li>
             <li>C3 (Keparahan Kemiskinan P₂): <strong>${item.p2.toFixed(2)}</strong></li>
-            <li>C4 (Tingkat Pengangguran TPT): <strong>${item.tpt.toFixed(2)}%</strong></li>
-            <li>C5 (Indeks Pembangunan Manusia): <strong>${item.ipm.toFixed(2)}</strong></li>
+            <li>C4 (Jumlah Penduduk Miskin): <strong>${item.jm.toFixed(2)} ribu jiwa</strong></li>
           </ul>
         </div>
         <div class="p-3 bg-blue-50/70 border border-blue-200 rounded-lg">
-          <div class="font-bold text-[#245B83] mb-1">2. Langkah Normalisasi Matriks (rᵢⱼ):</div>
+          <div class="font-bold text-[#245B83] mb-1">2. Langkah Normalisasi Matriks Benefit (rᵢⱼ = xᵢⱼ / max):</div>
           <ul class="space-y-1 text-[#245B83] font-mono text-[11px]">
-            <li>r₁ (P₀ - Benefit) = ${item.p0.toFixed(2)} / ${maxC1.toFixed(2)} = <strong>${item.r1.toFixed(4)}</strong></li>
-            <li>r₂ (P₁ - Benefit) = ${item.p1.toFixed(2)} / ${maxC2.toFixed(2)} = <strong>${item.r2.toFixed(4)}</strong></li>
-            <li>r₃ (P₂ - Benefit) = ${item.p2.toFixed(2)} / ${maxC3.toFixed(2)} = <strong>${item.r3.toFixed(4)}</strong></li>
-            <li>r₄ (TPT - Benefit) = ${item.tpt.toFixed(2)} / ${maxC4.toFixed(2)} = <strong>${item.r4.toFixed(4)}</strong></li>
-            <li>r₅ (IPM - Cost) = ${minC5.toFixed(2)} / ${item.ipm.toFixed(2)} = <strong>${item.r5.toFixed(4)}</strong></li>
+            <li>r₁ (P₀) = ${item.p0.toFixed(2)} / ${maxC1.toFixed(2)} = <strong>${item.r1.toFixed(4)}</strong></li>
+            <li>r₂ (P₁) = ${item.p1.toFixed(2)} / ${maxC2.toFixed(2)} = <strong>${item.r2.toFixed(4)}</strong></li>
+            <li>r₃ (P₂) = ${item.p2.toFixed(2)} / ${maxC3.toFixed(2)} = <strong>${item.r3.toFixed(4)}</strong></li>
+            <li>r₄ (Jml Miskin) = ${item.jm.toFixed(2)} / ${maxC4.toFixed(2)} = <strong>${item.r4.toFixed(4)}</strong></li>
           </ul>
         </div>
         <div class="p-3 bg-emerald-50/70 border border-emerald-200 rounded-lg">
           <div class="font-bold text-[#159B78] mb-1">3. Nilai Preferensi Terbobot (Vᵢ = Σ wⱼ × rᵢⱼ):</div>
           <p class="font-mono text-emerald-900 text-[11px] leading-relaxed">
-            Vᵢ = (${currentWeights.C1.toFixed(2)}×${item.r1.toFixed(4)}) + (${currentWeights.C2.toFixed(2)}×${item.r2.toFixed(4)}) + (${currentWeights.C3.toFixed(2)}×${item.r3.toFixed(4)}) + (${currentWeights.C4.toFixed(2)}×${item.r4.toFixed(4)}) + (${currentWeights.C5.toFixed(2)}×${item.r5.toFixed(4)})
+            Vᵢ = (${currentWeights.C1.toFixed(2)}×${item.r1.toFixed(4)}) + (${currentWeights.C2.toFixed(2)}×${item.r2.toFixed(4)}) + (${currentWeights.C3.toFixed(2)}×${item.r3.toFixed(4)}) + (${currentWeights.C4.toFixed(2)}×${item.r4.toFixed(4)})
           </p>
           <div class="mt-2 text-sm font-bold text-[#159B78]">
             Total Skor Vᵢ = ${item.score.toFixed(4)} (Peringkat #${item.rank})
@@ -1329,43 +1273,43 @@
     }
 
     function downloadSampleValidCSV() {
-      let content = "region_code,region_name,poverty_pct,p1_depth,p2_severity,tpt_pct,ipm_score\n";
+      let content = "region_code,region_name,poverty_pct,p1_depth,p2_severity,poor_count_k\n";
       currentData.forEach(d => {
-        content += `${d.code},"${d.name}",${d.p0.toFixed(2)},${d.p1.toFixed(2)},${d.p2.toFixed(2)},${d.tpt.toFixed(2)},${d.ipm.toFixed(2)}\n`;
+        content += `${d.code},"${d.name}",${d.p0.toFixed(2)},${d.p1.toFixed(2)},${d.p2.toFixed(2)},${d.jm.toFixed(2)}\n`;
       });
-      triggerDownload("dataset_uji_bps_jabar_2024_5kriteria.csv", content);
+      triggerDownload("dataset_kemiskinan_jabar_2024_4kriteria.csv", content);
     }
 
     function downloadSampleWithProvCSV() {
-      let content = "region_code,region_name,poverty_pct,p1_depth,p2_severity,tpt_pct,ipm_score\n";
-      content += '3200,"Provinsi Jawa Barat",7.46,1.25,0.27,6.75,74.92\n';
+      let content = "region_code,region_name,poverty_pct,p1_depth,p2_severity,poor_count_k\n";
+      content += '3200,"Provinsi Jawa Barat",7.46,1.25,0.27,3848.70\n';
       currentData.forEach(d => {
-        content += `${d.code},"${d.name}",${d.p0.toFixed(2)},${d.p1.toFixed(2)},${d.p2.toFixed(2)},${d.tpt.toFixed(2)},${d.ipm.toFixed(2)}\n`;
+        content += `${d.code},"${d.name}",${d.p0.toFixed(2)},${d.p1.toFixed(2)},${d.p2.toFixed(2)},${d.jm.toFixed(2)}\n`;
       });
       triggerDownload("dataset_uji_dengan_baris_provinsi.csv", content);
     }
 
     function downloadSampleErrorCSV() {
-      const content = `region_code,region_name,poverty_pct,p1_depth,p2_severity,tpt_pct,ipm_score
-3201,"Kabupaten Bogor",7.05,1.18,0.26,7.34,73.63
-3201,"Kabupaten Bogor",7.05,1.18,0.26,7.34,73.63
-3202,"Kabupaten Sukabumi",,1.05,0.20,7.11,70.18
-3203,"Kabupaten Cianjur",10.14,N/A,0.41,5.99,68.89
+      const content = `region_code,region_name,poverty_pct,p1_depth,p2_severity,poor_count_k
+3201,"Kabupaten Bogor",7.05,1.18,0.26,446.79
+3201,"Kabupaten Bogor",7.05,1.18,0.26,446.79
+3202,"Kabupaten Sukabumi",,1.05,0.20,175.93
+3203,"Kabupaten Cianjur",10.14,N/A,0.41,239.30
 `;
       triggerDownload("dataset_uji_error_validasi.csv", content);
     }
 
     function downloadCSVTemplate() {
-      const template = "region_code,region_name,poverty_pct,p1_depth,p2_severity,tpt_pct,ipm_score\n3201,Kabupaten Bogor,7.05,1.18,0.26,7.34,73.63\n3202,Kabupaten Sukabumi,6.87,1.05,0.20,7.11,70.18\n";
-      triggerDownload("template_impor_5kriteria_jabar.csv", template);
+      const template = "region_code,region_name,poverty_pct,p1_depth,p2_severity,poor_count_k\n3201,Kabupaten Bogor,7.05,1.18,0.26,446.79\n3202,Kabupaten Sukabumi,6.87,1.05,0.20,175.93\n";
+      triggerDownload("template_impor_kemiskinan_4kriteria_jabar.csv", template);
     }
 
     function exportCSVResults() {
-      let csv = "Peringkat,Kode_Wilayah,Nama_Wilayah,P0_Miskin,P1_Kedalaman,P2_Keparahan,TPT_Pct,IPM_Score,Skor_SAW_Vi,Kategori_Prioritas\n";
+      let csv = "Peringkat,Kode_Wilayah,Nama_Wilayah,P0_Miskin_Pct,P1_Kedalaman,P2_Keparahan,Jml_Miskin_Ribu,Skor_SAW_Vi,Kategori_Prioritas\n";
       calculatedResults.forEach(item => {
-        csv += `${item.rank},"${item.code}","${item.name}",${item.p0.toFixed(2)},${item.p1.toFixed(2)},${item.p2.toFixed(2)},${item.tpt.toFixed(2)},${item.ipm.toFixed(2)},${item.score.toFixed(4)},"${item.category}"\n`;
+        csv += `${item.rank},"${item.code}","${item.name}",${item.p0.toFixed(2)},${item.p1.toFixed(2)},${item.p2.toFixed(2)},${item.jm.toFixed(2)},${item.score.toFixed(4)},"${item.category}"\n`;
       });
-      triggerDownload("hasil_pemeringkatan_saw_5kriteria_jabar_2024.csv", csv);
+      triggerDownload("hasil_pemeringkatan_saw_kemiskinan_jabar_2024.csv", csv);
     }
 
     function saveCurrentCalculationToHistory() {
@@ -1374,16 +1318,16 @@
       historySessions.unshift({
         id: newId,
         time: now,
-        dataset: "BPS Jawa Barat 2024 (5 Kriteria)",
-        weights: `w₁:${(currentWeights.C1*100).toFixed(0)}%, w₂:${(currentWeights.C2*100).toFixed(0)}%, w₃:${(currentWeights.C3*100).toFixed(0)}%, w₄:${(currentWeights.C4*100).toFixed(0)}%, w₅:${(currentWeights.C5*100).toFixed(0)}%`,
+        dataset: "BPS Jawa Barat 2024 (4 Kriteria Kemiskinan)",
+        weights: `w₁:${(currentWeights.C1*100).toFixed(0)}%, w₂:${(currentWeights.C2*100).toFixed(0)}%, w₃:${(currentWeights.C3*100).toFixed(0)}%, w₄:${(currentWeights.C4*100).toFixed(0)}%`,
         count: currentData.length,
-        notes: "Sesi 5 Kriteria Disimpan Pengguna"
+        notes: "Sesi 4 Kriteria Kemiskinan Disimpan Pengguna"
       });
       renderHistoryTable();
-      alert("Sesi perhitungan 5 Kriteria berhasil disimpan ke riwayat audit!");
+      alert("Sesi perhitungan 4 Kriteria Kemiskinan berhasil disimpan ke riwayat audit!");
     }
 
-    // Intelligent File Upload & Parsing Handler (Mendukung Excel .XLSX dan CSV Resmi BPS / Open Data Jabar)
+    // Intelligent File Upload & Parsing Handler (Mendukung Excel .XLSX dan CSV Resmi BPS / Galura Data Jabar)
     function handleFileUpload(e) {
       const file = e.target.files[0];
       if (!file) return;
@@ -1407,7 +1351,6 @@
             const worksheet = workbook.Sheets[firstSheetName];
             rows = XLSX.utils.sheet_to_json(worksheet, { header: 1 });
           } else {
-            // Berkas CSV
             const text = evt.target.result;
             const lines = text.split(/\r?\n/).map(l => l.trim()).filter(l => l.length > 0);
             const delimiter = lines[0].includes(';') ? ';' : ',';
@@ -1426,36 +1369,47 @@
       } else {
         reader.readAsText(file);
       }
+      e.target.value = '';
     }
 
-    // Engine Pemrosesan Baris Data (Cerdas menyaring tahun 2024 & multi/single indikator)
+    // Normalisasi nama wilayah dengan mempertahankan perbedaan Kabupaten vs Kota
+    function normalizeRegionKey(name) {
+      return String(name || '')
+        .toLowerCase()
+        .replace(/^kab\.\s+/i, 'kabupaten ')
+        .replace(/\s+/g, ' ')
+        .trim();
+    }
+
+    // Engine Pemrosesan Baris Data (Cerdas menyaring tahun 2024 & multi/single indikator kemiskinan)
     function processParsedRows(rows, fileName) {
       if (!rows || rows.length < 2) {
         alert("Berkas kosong atau tidak memiliki baris data yang cukup.");
         return;
       }
 
-      // Ambil Header baris pertama
       const headers = rows[0].map(h => (h !== undefined && h !== null ? String(h).trim().toLowerCase().replace(/['"]/g, '') : ''));
 
-      // Pemetaan indeks kolom umum
       const colIdx = {
         code: headers.findIndex(h => (h.includes('kode') && (h.includes('kabupaten') || h.includes('kota') || h.includes('wilayah') || h.includes('daerah'))) || h === 'kode' || h === 'code' || h === 'region_code'),
         name: headers.findIndex(h => (h.includes('nama') && (h.includes('kabupaten') || h.includes('kota') || h.includes('wilayah') || h.includes('daerah'))) || h === 'nama' || h === 'name' || h === 'region_name' || h === 'wilayah'),
         year: headers.findIndex(h => h.includes('tahun') || h.includes('year') || h.includes('periode')),
-        p0: headers.findIndex(h => h.includes('persentase_penduduk_miskin') || h.includes('poverty') || h.includes('p0') || (h.includes('miskin') && !h.includes('kedalaman') && !h.includes('keparahan'))),
+        p0: headers.findIndex(h => h.includes('persentase_penduduk_miskin') || h.includes('persentase_tingkat_kemiskinan') || h.includes('poverty') || h.includes('p0') || (h.includes('persentase') && h.includes('miskin'))),
         p1: headers.findIndex(h => h.includes('indeks_kedalaman') || h.includes('kedalaman') || h.includes('depth') || h.includes('p1')),
         p2: headers.findIndex(h => h.includes('indeks_keparahan') || h.includes('keparahan') || h.includes('severity') || h.includes('p2')),
-        tpt: headers.findIndex(h => h.includes('tingkat_pengangguran') || h.includes('tpt') || h.includes('pengangguran') || h.includes('c4')),
-        ipm: headers.findIndex(h => h.includes('indeks_pembangunan') || h.includes('ipm') || h.includes('hdi') || h.includes('c5'))
+        jm: headers.findIndex(h => h.includes('jumlah_penduduk_miskin') || h.includes('poor_count') || h.includes('jml_miskin') || (h.includes('jumlah') && h.includes('miskin')))
       };
 
       if (colIdx.name === -1) {
-        alert("Gagal Impor: Kolom nama kabupaten/kota tidak ditemukan di dalam berkas.");
+        if (headers.some(h => h.includes('nama_provinsi') || h.includes('provinsi'))) {
+          alert("Gagal Impor: Berkas ini adalah data tingkat Provinsi Jawa Barat (hanya 1 baris provinsi), bukan rincian 27 Kabupaten/Kota.\n\nUntuk SPK SAW penentuan daerah prioritas, silakan pilih dataset yang berjudul 'Berdasarkan Kabupaten/Kota di Jawa Barat' pada portal Galura Data Jabar.");
+        } else {
+          alert("Gagal Impor: Kolom nama kabupaten/kota tidak ditemukan di dalam berkas.");
+        }
         return;
       }
 
-      // Tentukan target tahun jika ada kolom 'tahun' (contoh: berkas time-series Open Data Jabar)
+      // Tentukan target tahun jika ada kolom 'tahun' (berkas time-series Galura Data Jabar)
       let targetYear = '2024';
       if (colIdx.year !== -1) {
         const foundYears = [];
@@ -1464,22 +1418,14 @@
           if (y && !isNaN(parseInt(y, 10))) foundYears.push(parseInt(y, 10));
         }
         if (foundYears.length > 0) {
-          if (foundYears.includes(2024)) {
-            targetYear = '2024';
-          } else {
-            targetYear = String(Math.max(...foundYears));
-          }
+          targetYear = foundYears.includes(2024) ? '2024' : String(Math.max(...foundYears));
         }
       }
 
-      // Deteksi apakah berkas adalah Single Indikator Resmi (seperti unduhan Open Data Jabar)
-      const hasOnlyP2 = colIdx.p2 !== -1 && colIdx.p0 === -1 && colIdx.tpt === -1 && colIdx.ipm === -1;
-      const hasOnlyP1 = colIdx.p1 !== -1 && colIdx.p0 === -1 && colIdx.tpt === -1 && colIdx.ipm === -1;
-      const hasOnlyP0 = colIdx.p0 !== -1 && colIdx.p2 === -1 && colIdx.p1 === -1 && colIdx.tpt === -1 && colIdx.ipm === -1;
-      const hasOnlyTPT = colIdx.tpt !== -1 && colIdx.p0 === -1 && colIdx.p2 === -1 && colIdx.ipm === -1;
-      const hasOnlyIPM = colIdx.ipm !== -1 && colIdx.p0 === -1 && colIdx.p2 === -1 && colIdx.tpt === -1;
+      // Deteksi apakah berkas adalah Single Indikator Kemiskinan Resmi (Galura Data Jabar)
+      const detectedCount = [colIdx.p0, colIdx.p1, colIdx.p2, colIdx.jm].filter(idx => idx !== -1).length;
 
-      if (hasOnlyP2 || hasOnlyP1 || hasOnlyP0 || hasOnlyTPT || hasOnlyIPM) {
+      if (detectedCount === 1) {
         let indicatorTitle = '';
         let matchedCount = 0;
 
@@ -1487,7 +1433,6 @@
           const row = rows[i];
           if (!row || row.length === 0) continue;
 
-          // Saring tahun jika ada kolom tahun
           if (colIdx.year !== -1) {
             const rowYear = String(row[colIdx.year] || '').trim();
             if (rowYear !== targetYear) continue;
@@ -1497,89 +1442,99 @@
           const rawName = String(row[colIdx.name] || '').trim();
           if (!rawName || rawName.toLowerCase().includes('provinsi') || rawName.toLowerCase() === 'jawa barat') continue;
 
-          // Normalisasi nama wilayah untuk pencocokan 27 Kabupaten/Kota
-          const cleanName = rawName.toLowerCase().replace(/^(kabupaten|kota)\s+/i, '').trim();
+          const normRaw = normalizeRegionKey(rawName);
           const target = currentData.find(d => {
-            if (rawCode && String(d.code) === String(rawCode)) return true;
-            const currentClean = d.name.toLowerCase().replace(/^(kabupaten|kota)\s+/i, '').trim();
-            return currentClean === cleanName || d.name.toLowerCase() === rawName.toLowerCase();
+            if (rawCode && String(d.code) === rawCode) return true;
+            return normalizeRegionKey(d.name) === normRaw;
           });
 
           if (target) {
-            if (hasOnlyP2) {
+            if (colIdx.p2 !== -1) {
               const val = parseFloat(String(row[colIdx.p2]).replace(',', '.'));
               if (!isNaN(val)) { target.p2 = val; indicatorTitle = 'Indeks Keparahan Kemiskinan (P₂)'; matchedCount++; }
-            } else if (hasOnlyP1) {
+            } else if (colIdx.p1 !== -1) {
               const val = parseFloat(String(row[colIdx.p1]).replace(',', '.'));
               if (!isNaN(val)) { target.p1 = val; indicatorTitle = 'Indeks Kedalaman Kemiskinan (P₁)'; matchedCount++; }
-            } else if (hasOnlyP0) {
+            } else if (colIdx.p0 !== -1) {
               const val = parseFloat(String(row[colIdx.p0]).replace(',', '.'));
               if (!isNaN(val)) { target.p0 = val; indicatorTitle = 'Persentase Penduduk Miskin (P₀)'; matchedCount++; }
-            } else if (hasOnlyTPT) {
-              const val = parseFloat(String(row[colIdx.tpt]).replace(',', '.'));
-              if (!isNaN(val)) { target.tpt = val; indicatorTitle = 'Tingkat Pengangguran Terbuka (TPT)'; matchedCount++; }
-            } else if (hasOnlyIPM) {
-              const val = parseFloat(String(row[colIdx.ipm]).replace(',', '.'));
-              if (!isNaN(val)) { target.ipm = val; indicatorTitle = 'Indeks Pembangunan Manusia (IPM)'; matchedCount++; }
+            } else if (colIdx.jm !== -1) {
+              const val = parseFloat(String(row[colIdx.jm]).replace(',', '.'));
+              if (!isNaN(val)) { target.jm = val; indicatorTitle = 'Jumlah Penduduk Miskin (ribu jiwa)'; matchedCount++; }
             }
           }
         }
 
         if (matchedCount > 0) {
           runSAW();
-          alert(`✅ BERHASIL MEMBACA DATA RESMI OPEN DATA JABAR / BPS!\n\n• Indikator: ${indicatorTitle}\n• Tahun yang disaring: ${targetYear}\n• Wilayah terverifikasi: ${matchedCount} Kabupaten/Kota\n\nSkor dan pemeringkatan SAW langsung diperbarui otomatis berdasarkan data resmi ini.`);
+          alert(`BERHASIL MEMBACA DATA RESMI GALURA DATA JABAR / BPS!\n\n• Indikator: ${indicatorTitle}\n• Tahun yang disaring: ${targetYear}\n• Wilayah terverifikasi: ${matchedCount} Kabupaten/Kota\n\nSkor dan pemeringkatan SAW langsung diperbarui otomatis.`);
           switchPage('regions');
           return;
         } else {
-          alert(`Gagal mencocokkan wilayah untuk tahun ${targetYear}.`);
+          alert(`Gagal mencocokkan wilayah untuk tahun ${targetYear}. Pastikan berkas berisi 27 Kabupaten/Kota di Jawa Barat.`);
           return;
         }
       }
 
-      // Kasus Multi-Indikator (Dataset Lengkap 5 atau 3 Kriteria)
+      // Kasus Multi-Indikator (Dataset Gabungan 4 Kriteria Kemiskinan)
+      if (detectedCount === 0) {
+        alert("Gagal Impor: Kolom indikator kemiskinan (P₀, P₁, P₂, atau Jumlah Penduduk Miskin) tidak ditemukan.");
+        return;
+      }
+
       const newParsed = [];
       let provFiltered = false;
+      const seenRegions = new Set();
 
       for (let i = 1; i < rows.length; i++) {
         const cols = rows[i];
         if (!cols || cols.length === 0) continue;
 
-        // Saring tahun jika ada
         if (colIdx.year !== -1) {
           const rowYear = String(cols[colIdx.year] || '').trim();
           if (rowYear && rowYear !== targetYear) continue;
         }
 
         const rName = String(cols[colIdx.name] || '').trim();
+        if (!rName) continue;
         if (rName.toLowerCase().includes('provinsi') || rName.toLowerCase() === 'jawa barat') {
           provFiltered = true;
           continue;
         }
 
-        const valP0 = colIdx.p0 !== -1 ? parseFloat(String(cols[colIdx.p0] || '').replace(',', '.')) : 7.5;
-        const valP1 = colIdx.p1 !== -1 ? parseFloat(String(cols[colIdx.p1] || '').replace(',', '.')) : 1.3;
-        const valP2 = colIdx.p2 !== -1 ? parseFloat(String(cols[colIdx.p2] || '').replace(',', '.')) : 0.28;
-        const valTPT = colIdx.tpt !== -1 ? parseFloat(String(cols[colIdx.tpt] || '').replace(',', '.')) : 6.75;
-        const valIPM = colIdx.ipm !== -1 ? parseFloat(String(cols[colIdx.ipm] || '').replace(',', '.')) : 74.5;
-
-        if (rName && !isNaN(valP0)) {
-          newParsed.push({
-            code: colIdx.code !== -1 && cols[colIdx.code] ? String(cols[colIdx.code]).trim() : (3200 + i).toString(),
-            name: rName,
-            type: rName.toLowerCase().includes('kota') ? 'Kota' : 'Kabupaten',
-            p0: !isNaN(valP0) ? valP0 : 7.5,
-            p1: !isNaN(valP1) ? valP1 : 1.3,
-            p2: !isNaN(valP2) ? valP2 : 0.28,
-            tpt: !isNaN(valTPT) ? valTPT : 6.75,
-            ipm: !isNaN(valIPM) ? valIPM : 74.5
-          });
+        const normKey = normalizeRegionKey(rName);
+        if (seenRegions.has(normKey)) {
+          alert(`Gagal Impor: Wilayah '${rName}' terdeteksi duplikat pada baris ke-${i + 1}.`);
+          return;
         }
+        seenRegions.add(normKey);
+
+        const parseCell = idx => (idx !== -1 ? parseFloat(String(cols[idx] ?? '').replace(',', '.')) : NaN);
+        const valP0 = parseCell(colIdx.p0);
+        const valP1 = parseCell(colIdx.p1);
+        const valP2 = parseCell(colIdx.p2);
+        const valJM = parseCell(colIdx.jm);
+
+        if ((colIdx.p0 !== -1 && isNaN(valP0)) || (colIdx.p1 !== -1 && isNaN(valP1)) || (colIdx.p2 !== -1 && isNaN(valP2)) || (colIdx.jm !== -1 && isNaN(valJM))) {
+          alert(`Gagal Impor: Nilai indikator kosong atau bukan angka pada baris ke-${i + 1} (${rName}).`);
+          return;
+        }
+
+        newParsed.push({
+          code: colIdx.code !== -1 && cols[colIdx.code] ? String(cols[colIdx.code]).trim() : (3200 + i).toString(),
+          name: rName,
+          type: rName.toLowerCase().includes('kota') ? 'Kota' : 'Kabupaten',
+          p0: !isNaN(valP0) ? valP0 : 0,
+          p1: !isNaN(valP1) ? valP1 : 0,
+          p2: !isNaN(valP2) ? valP2 : 0,
+          jm: !isNaN(valJM) ? valJM : 0
+        });
       }
 
       if (newParsed.length > 0) {
         currentData = newParsed;
         runSAW();
-        let msg = `✅ Berhasil mengimpor ${newParsed.length} wilayah ke dalam sistem!`;
+        let msg = `Berhasil mengimpor ${newParsed.length} wilayah (4 Kriteria Kemiskinan) ke dalam sistem!`;
         if (provFiltered) msg += "\n(Baris agregat 'Provinsi Jawa Barat' otomatis difilter sesuai PRD).";
         alert(msg);
         switchPage('regions');
