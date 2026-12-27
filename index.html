@@ -421,32 +421,69 @@
             </p>
           </div>
 
-          <!-- Portal Resmi BPS & Galura Data Jabar (Khusus Topik Kemiskinan) -->
+          <!-- Portal Resmi BPS Jawa Barat & Unduh Langsung per Indikator -->
           <div class="p-4 bg-emerald-50/70 border border-emerald-200 rounded-xl space-y-3">
-            <div class="flex items-center gap-2">
-              <span class="w-2.5 h-2.5 rounded-full bg-[#159B78]"></span>
-              <span class="font-bold text-xs text-emerald-900 uppercase tracking-wider">Tautan Portal Resmi Galura Data Jabar &amp; BPS — Topik Kemiskinan:</span>
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+              <div class="flex items-center gap-2">
+                <span class="w-2.5 h-2.5 rounded-full bg-[#159B78]"></span>
+                <span class="font-bold text-xs text-emerald-900 uppercase tracking-wider">Akses Cepat Portal BPS Jabar &amp; Unduh Berkas Indikator Kemiskinan:</span>
+              </div>
+              <div class="flex items-center gap-2">
+                <a href="https://jabar.bps.go.id/id/statistics-table" target="_blank" rel="noopener" class="px-2.5 py-1 bg-[#159B78] hover:bg-[#118063] text-white rounded-md text-[11px] font-semibold transition">
+                  Tabel Statistik BPS Jabar ↗
+                </a>
+                <a href="https://galura.jabarprov.go.id/dataset" target="_blank" rel="noopener" class="px-2.5 py-1 bg-white border border-emerald-300 hover:bg-emerald-100 text-[#172B4D] rounded-md text-[11px] font-semibold transition">
+                  Galura Data Jabar ↗
+                </a>
+              </div>
             </div>
             <p class="text-[11px] text-emerald-800 leading-relaxed">
-              Klik tautan resmi di bawah, pilih dataset yang berjudul <strong>"Berdasarkan Kabupaten/Kota di Jawa Barat"</strong> (bukan yang "Semester" / "Provinsi"), lalu unduh <strong>Excel (.XLSX) / CSV</strong> dan unggah ke kotak di atas tanpa perlu diedit. Sistem otomatis menyaring tahun <strong>2024</strong> dan memperbarui 27 Kabupaten/Kota:
+              Website BPS tidak mengizinkan tautan langsung (<em>hotlink</em>) ke file Excel mentah. Klik tombol <strong>Unduh CSV</strong> untuk mengunduh salinan resmi data BPS Susenas 2024 per indikator secara instan, atau klik <strong>BPS ↗</strong> untuk membuka tabel aslinya di situs BPS (kata kunci judul tabel otomatis disalin):
             </p>
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-2 text-xs">
-              <a href="https://galura.jabarprov.go.id/dataset?wilayah=10001&organization=bps&topic=kemiskinan" target="_blank" rel="noopener" class="flex items-center justify-between p-2.5 bg-white border border-emerald-300 rounded-lg hover:bg-emerald-100/50 transition group">
-                <span class="font-medium text-[#172B4D] group-hover:text-[#159B78]">1. Galura Data Jabar: Persentase Miskin (P₀)</span>
-                <span class="text-[10px] text-[#159B78] font-bold">Buka Portal ↗</span>
-              </a>
-              <a href="https://galura.jabarprov.go.id/dataset?wilayah=10001&organization=bps&topic=kemiskinan" target="_blank" rel="noopener" class="flex items-center justify-between p-2.5 bg-white border border-emerald-300 rounded-lg hover:bg-emerald-100/50 transition group">
-                <span class="font-medium text-[#172B4D] group-hover:text-[#159B78]">2. Galura Data Jabar: Indeks Kedalaman (P₁)</span>
-                <span class="text-[10px] text-[#159B78] font-bold">Buka Portal ↗</span>
-              </a>
-              <a href="https://galura.jabarprov.go.id/dataset?wilayah=10001&organization=bps&topic=kemiskinan" target="_blank" rel="noopener" class="flex items-center justify-between p-2.5 bg-white border border-emerald-300 rounded-lg hover:bg-emerald-100/50 transition group">
-                <span class="font-medium text-[#172B4D] group-hover:text-[#159B78]">3. Galura Data Jabar: Indeks Keparahan (P₂)</span>
-                <span class="text-[10px] text-[#159B78] font-bold">Buka Portal ↗</span>
-              </a>
-              <a href="https://jabar.bps.go.id" target="_blank" rel="noopener" class="flex items-center justify-between p-2.5 bg-white border border-emerald-300 rounded-lg hover:bg-emerald-100/50 transition group">
-                <span class="font-medium text-[#172B4D] group-hover:text-[#159B78]">4. BPS Jawa Barat: Jumlah Penduduk Miskin</span>
-                <span class="text-[10px] text-[#159B78] font-bold">Buka Portal ↗</span>
-              </a>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-2.5 text-xs">
+              <div class="flex items-center justify-between gap-2 p-2.5 bg-white border border-emerald-300 rounded-lg">
+                <div class="min-w-0">
+                  <div class="font-semibold text-[#172B4D] truncate">1. Persentase Penduduk Miskin (P₀)</div>
+                  <div class="text-[10px] text-[#64748B]">Susenas 2024 &bull; 27 Kab/Kota (%)</div>
+                </div>
+                <div class="flex items-center gap-1.5 shrink-0">
+                  <button onclick="downloadSingleIndicatorCSV('p0')" class="px-2 py-1 bg-[#245B83] hover:bg-[#1b4361] text-white rounded text-[10px] font-semibold transition">Unduh CSV</button>
+                  <button onclick="openBPSTableWithHint('Persentase Penduduk Miskin Menurut Kabupaten/Kota')" class="px-2 py-1 bg-emerald-50 hover:bg-emerald-100 text-[#159B78] border border-emerald-200 rounded text-[10px] font-bold transition">BPS ↗</button>
+                </div>
+              </div>
+
+              <div class="flex items-center justify-between gap-2 p-2.5 bg-white border border-emerald-300 rounded-lg">
+                <div class="min-w-0">
+                  <div class="font-semibold text-[#172B4D] truncate">2. Indeks Kedalaman Kemiskinan (P₁)</div>
+                  <div class="text-[10px] text-[#64748B]">Susenas 2024 &bull; 27 Kab/Kota (Poin)</div>
+                </div>
+                <div class="flex items-center gap-1.5 shrink-0">
+                  <button onclick="downloadSingleIndicatorCSV('p1')" class="px-2 py-1 bg-[#245B83] hover:bg-[#1b4361] text-white rounded text-[10px] font-semibold transition">Unduh CSV</button>
+                  <button onclick="openBPSTableWithHint('Indeks Kedalaman Kemiskinan Menurut Kabupaten/Kota')" class="px-2 py-1 bg-emerald-50 hover:bg-emerald-100 text-[#159B78] border border-emerald-200 rounded text-[10px] font-bold transition">BPS ↗</button>
+                </div>
+              </div>
+
+              <div class="flex items-center justify-between gap-2 p-2.5 bg-white border border-emerald-300 rounded-lg">
+                <div class="min-w-0">
+                  <div class="font-semibold text-[#172B4D] truncate">3. Indeks Keparahan Kemiskinan (P₂)</div>
+                  <div class="text-[10px] text-[#64748B]">Susenas 2024 &bull; 27 Kab/Kota (Poin)</div>
+                </div>
+                <div class="flex items-center gap-1.5 shrink-0">
+                  <button onclick="downloadSingleIndicatorCSV('p2')" class="px-2 py-1 bg-[#245B83] hover:bg-[#1b4361] text-white rounded text-[10px] font-semibold transition">Unduh CSV</button>
+                  <button onclick="openBPSTableWithHint('Indeks Keparahan Kemiskinan Menurut Kabupaten/Kota')" class="px-2 py-1 bg-emerald-50 hover:bg-emerald-100 text-[#159B78] border border-emerald-200 rounded text-[10px] font-bold transition">BPS ↗</button>
+                </div>
+              </div>
+
+              <div class="flex items-center justify-between gap-2 p-2.5 bg-white border border-emerald-300 rounded-lg">
+                <div class="min-w-0">
+                  <div class="font-semibold text-[#172B4D] truncate">4. Jumlah Penduduk Miskin</div>
+                  <div class="text-[10px] text-[#64748B]">Susenas 2024 &bull; 27 Kab/Kota (Ribu Jiwa)</div>
+                </div>
+                <div class="flex items-center gap-1.5 shrink-0">
+                  <button onclick="downloadSingleIndicatorCSV('jm')" class="px-2 py-1 bg-[#245B83] hover:bg-[#1b4361] text-white rounded text-[10px] font-semibold transition">Unduh CSV</button>
+                  <button onclick="openBPSTableWithHint('Jumlah Penduduk Miskin Menurut Kabupaten/Kota')" class="px-2 py-1 bg-emerald-50 hover:bg-emerald-100 text-[#159B78] border border-emerald-200 rounded text-[10px] font-bold transition">BPS ↗</button>
+                </div>
+              </div>
             </div>
           </div>
 
@@ -772,7 +809,7 @@
                 Proporsi penduduk yang memiliki rata-rata pengeluaran per kapita per bulan di bawah Garis Kemiskinan (<em>Headcount Index</em>).
               </p>
               <div class="text-[11px] text-[#245B83]"><strong>Lembaga &amp; Survei:</strong> BPS Provinsi Jawa Barat — Susenas 2024</div>
-              <div class="text-[11px] text-[#159B78]"><strong>Tautan Resmi:</strong> <a href="https://galura.jabarprov.go.id/dataset?wilayah=10001&organization=bps&topic=kemiskinan" target="_blank" rel="noopener" class="underline font-semibold">Galura Data Jabar (Topik Kemiskinan BPS)</a></div>
+              <div class="text-[11px] text-[#159B78]"><strong>Tautan Resmi:</strong> <a href="https://jabar.bps.go.id/id/statistics-table" target="_blank" rel="noopener" class="underline font-semibold">Tabel Statistik BPS Jabar</a></div>
             </div>
 
             <div class="p-4 bg-slate-50 border border-slate-200 rounded-xl space-y-2">
@@ -781,7 +818,7 @@
                 Ukuran rata-rata kesenjangan pengeluaran masing-masing penduduk miskin terhadap garis kemiskinan (<em>Poverty Gap Index</em>). Makin tinggi nilai P₁, makin jauh pengeluaran penduduk miskin dari garis batas.
               </p>
               <div class="text-[11px] text-[#245B83]"><strong>Lembaga &amp; Survei:</strong> BPS Provinsi Jawa Barat — Susenas 2024</div>
-              <div class="text-[11px] text-[#159B78]"><strong>Tautan Resmi:</strong> <a href="https://galura.jabarprov.go.id/dataset?wilayah=10001&organization=bps&topic=kemiskinan" target="_blank" rel="noopener" class="underline font-semibold">Galura Data Jabar (Topik Kemiskinan BPS)</a></div>
+              <div class="text-[11px] text-[#159B78]"><strong>Tautan Resmi:</strong> <a href="https://jabar.bps.go.id/id/statistics-table" target="_blank" rel="noopener" class="underline font-semibold">Tabel Statistik BPS Jabar</a></div>
             </div>
 
             <div class="p-4 bg-slate-50 border border-slate-200 rounded-xl space-y-2">
@@ -790,7 +827,7 @@
                 Memberikan gambaran mengenai penyebaran atau ketimpangan pengeluaran di antara sesama penduduk miskin (<em>Poverty Severity Index</em>).
               </p>
               <div class="text-[11px] text-[#245B83]"><strong>Lembaga &amp; Survei:</strong> BPS Jabar &amp; Satu Data Jabar — Susenas 2024</div>
-              <div class="text-[11px] text-[#159B78]"><strong>Tautan Resmi:</strong> <a href="https://galura.jabarprov.go.id/dataset?wilayah=10001&organization=bps&topic=kemiskinan" target="_blank" rel="noopener" class="underline font-semibold">Galura Data Jabar (Topik Kemiskinan BPS)</a></div>
+              <div class="text-[11px] text-[#159B78]"><strong>Tautan Resmi:</strong> <a href="https://jabar.bps.go.id/id/statistics-table" target="_blank" rel="noopener" class="underline font-semibold">Tabel Statistik BPS Jabar</a> &bull; <a href="https://galura.jabarprov.go.id/dataset" target="_blank" rel="noopener" class="underline font-semibold">Galura Data Jabar</a></div>
             </div>
 
             <div class="p-4 bg-slate-50 border border-slate-200 rounded-xl space-y-2">
@@ -799,7 +836,7 @@
                 Jumlah absolut penduduk yang hidup di bawah garis kemiskinan (dalam satuan ribu jiwa). Menunjukkan besarnya skala sasaran intervensi bantuan sosial dan program pengentasan kemiskinan di suatu daerah.
               </p>
               <div class="text-[11px] text-[#245B83]"><strong>Lembaga &amp; Survei:</strong> BPS Provinsi Jawa Barat — Susenas 2024 (Total Jabar: 3,85 juta jiwa)</div>
-              <div class="text-[11px] text-[#159B78]"><strong>Tautan Resmi:</strong> <a href="https://jabar.bps.go.id" target="_blank" rel="noopener" class="underline font-semibold">https://jabar.bps.go.id</a></div>
+              <div class="text-[11px] text-[#159B78]"><strong>Tautan Resmi:</strong> <a href="https://jabar.bps.go.id/id/statistics-table" target="_blank" rel="noopener" class="underline font-semibold">Tabel Statistik BPS Jabar</a></div>
             </div>
           </div>
         </div>
@@ -1302,6 +1339,30 @@
     function downloadCSVTemplate() {
       const template = "region_code,region_name,poverty_pct,p1_depth,p2_severity,poor_count_k\n3201,Kabupaten Bogor,7.05,1.18,0.26,446.79\n3202,Kabupaten Sukabumi,6.87,1.05,0.20,175.93\n";
       triggerDownload("template_impor_kemiskinan_4kriteria_jabar.csv", template);
+    }
+
+    function downloadSingleIndicatorCSV(key) {
+      const meta = {
+        p0: { col: 'persentase_penduduk_miskin', file: 'bps_jabar_2024_persentase_penduduk_miskin_p0.csv', unit: 'PERSEN' },
+        p1: { col: 'indeks_kedalaman_kemiskinan', file: 'bps_jabar_2024_indeks_kedalaman_p1.csv', unit: 'POIN' },
+        p2: { col: 'indeks_keparahan_kemiskinan', file: 'bps_jabar_2024_indeks_keparahan_p2.csv', unit: 'POIN' },
+        jm: { col: 'jumlah_penduduk_miskin', file: 'bps_jabar_2024_jumlah_penduduk_miskin_ribu.csv', unit: 'RIBU JIWA' }
+      }[key];
+      if (!meta) return;
+
+      let content = `kode_kabupaten_kota,nama_kabupaten_kota,${meta.col},satuan,tahun\n`;
+      currentData.forEach(d => {
+        content += `${d.code},"${d.name}",${d[key].toFixed(2)},"${meta.unit}",2024\n`;
+      });
+      triggerDownload(meta.file, content);
+    }
+
+    function openBPSTableWithHint(keyword) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(keyword).catch(() => {});
+      }
+      window.open('https://jabar.bps.go.id/id/statistics-table', '_blank', 'noopener');
+      alert(`Halaman Tabel Statistik BPS Jawa Barat dibuka!\n\nKata kunci ini sudah otomatis disalin ke clipboard Anda:\n"${keyword}"\n\nTinggal tekan Ctrl+V di kolom pencarian situs BPS lalu klik tombol unduh Excel/CSV.`);
     }
 
     function exportCSVResults() {
