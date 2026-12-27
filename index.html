@@ -438,7 +438,7 @@
               </div>
             </div>
             <p class="text-[11px] text-emerald-800 leading-relaxed">
-              Website BPS tidak mengizinkan tautan langsung (<em>hotlink</em>) ke file Excel mentah. Klik tombol <strong>Unduh CSV</strong> untuk mengunduh salinan resmi data BPS Susenas 2024 per indikator secara instan, atau klik <strong>BPS ↗</strong> untuk membuka tabel aslinya di situs BPS (kata kunci judul tabel otomatis disalin):
+              Klik <strong>Unduh CSV</strong> untuk langsung mengunduh salinan data BPS Susenas 2024 per indikator, atau klik <strong>BPS ↗</strong> lalu buka menu <strong>Produk &rarr; Statistik menurut Subjek &rarr; Kondisi Tempat Tinggal, Kemiskinan, dan Permasalahan Sosial</strong> untuk mengunduh tabel aslinya:
             </p>
             <div class="grid grid-cols-1 md:grid-cols-2 gap-2.5 text-xs">
               <div class="flex items-center justify-between gap-2 p-2.5 bg-white border border-emerald-300 rounded-lg">
@@ -448,7 +448,7 @@
                 </div>
                 <div class="flex items-center gap-1.5 shrink-0">
                   <button onclick="downloadSingleIndicatorCSV('p0')" class="px-2 py-1 bg-[#245B83] hover:bg-[#1b4361] text-white rounded text-[10px] font-semibold transition">Unduh CSV</button>
-                  <button onclick="openBPSTableWithHint('Persentase Penduduk Miskin Menurut Kabupaten/Kota')" class="px-2 py-1 bg-emerald-50 hover:bg-emerald-100 text-[#159B78] border border-emerald-200 rounded text-[10px] font-bold transition">BPS ↗</button>
+                  <a href="https://jabar.bps.go.id/id" target="_blank" rel="noopener" class="px-2 py-1 bg-emerald-50 hover:bg-emerald-100 text-[#159B78] border border-emerald-200 rounded text-[10px] font-bold transition">BPS ↗</a>
                 </div>
               </div>
 
@@ -459,7 +459,7 @@
                 </div>
                 <div class="flex items-center gap-1.5 shrink-0">
                   <button onclick="downloadSingleIndicatorCSV('p1')" class="px-2 py-1 bg-[#245B83] hover:bg-[#1b4361] text-white rounded text-[10px] font-semibold transition">Unduh CSV</button>
-                  <button onclick="openBPSTableWithHint('Indeks Kedalaman Kemiskinan Menurut Kabupaten/Kota')" class="px-2 py-1 bg-emerald-50 hover:bg-emerald-100 text-[#159B78] border border-emerald-200 rounded text-[10px] font-bold transition">BPS ↗</button>
+                  <a href="https://jabar.bps.go.id/id" target="_blank" rel="noopener" class="px-2 py-1 bg-emerald-50 hover:bg-emerald-100 text-[#159B78] border border-emerald-200 rounded text-[10px] font-bold transition">BPS ↗</a>
                 </div>
               </div>
 
@@ -470,7 +470,7 @@
                 </div>
                 <div class="flex items-center gap-1.5 shrink-0">
                   <button onclick="downloadSingleIndicatorCSV('p2')" class="px-2 py-1 bg-[#245B83] hover:bg-[#1b4361] text-white rounded text-[10px] font-semibold transition">Unduh CSV</button>
-                  <button onclick="openBPSTableWithHint('Indeks Keparahan Kemiskinan Menurut Kabupaten/Kota')" class="px-2 py-1 bg-emerald-50 hover:bg-emerald-100 text-[#159B78] border border-emerald-200 rounded text-[10px] font-bold transition">BPS ↗</button>
+                  <a href="https://jabar.bps.go.id/id" target="_blank" rel="noopener" class="px-2 py-1 bg-emerald-50 hover:bg-emerald-100 text-[#159B78] border border-emerald-200 rounded text-[10px] font-bold transition">BPS ↗</a>
                 </div>
               </div>
 
@@ -481,7 +481,7 @@
                 </div>
                 <div class="flex items-center gap-1.5 shrink-0">
                   <button onclick="downloadSingleIndicatorCSV('jm')" class="px-2 py-1 bg-[#245B83] hover:bg-[#1b4361] text-white rounded text-[10px] font-semibold transition">Unduh CSV</button>
-                  <button onclick="openBPSTableWithHint('Jumlah Penduduk Miskin Menurut Kabupaten/Kota')" class="px-2 py-1 bg-emerald-50 hover:bg-emerald-100 text-[#159B78] border border-emerald-200 rounded text-[10px] font-bold transition">BPS ↗</button>
+                  <a href="https://jabar.bps.go.id/id" target="_blank" rel="noopener" class="px-2 py-1 bg-emerald-50 hover:bg-emerald-100 text-[#159B78] border border-emerald-200 rounded text-[10px] font-bold transition">BPS ↗</a>
                 </div>
               </div>
             </div>
@@ -1355,14 +1355,6 @@
         content += `${d.code},"${d.name}",${d[key].toFixed(2)},"${meta.unit}",2024\n`;
       });
       triggerDownload(meta.file, content);
-    }
-
-    function openBPSTableWithHint(keyword) {
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(keyword).catch(() => {});
-      }
-      window.open('https://jabar.bps.go.id/id', '_blank', 'noopener');
-      alert(`Halaman Tabel Statistik BPS Jawa Barat dibuka!\n\nKata kunci ini sudah otomatis disalin ke clipboard Anda:\n"${keyword}"\n\nTinggal tekan Ctrl+V di kolom pencarian situs BPS lalu klik tombol unduh Excel/CSV.`);
     }
 
     function exportCSVResults() {
